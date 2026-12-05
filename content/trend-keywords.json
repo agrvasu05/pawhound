@@ -1,189 +1,207 @@
 {
-  "generated_at": "2026-12-04T22:05:24.305Z",
+  "generated_at": "2026-12-05T21:58:12.339Z",
   "region": "US",
   "keywords": [
-    {
-      "keyword": "entry table christmas decor ideas",
-      "niche": "home decor",
-      "pop": 93,
-      "mom": 800,
-      "yoy": -50,
-      "rising": true,
-      "score": 203
-    },
-    {
-      "keyword": "fireplace garland",
-      "niche": "home decor",
-      "pop": 93,
-      "mom": 800,
-      "yoy": -6,
-      "rising": true,
-      "score": 203
-    },
     {
       "keyword": "mantle garland",
       "niche": "home decor",
       "pop": 92,
-      "mom": 900,
+      "mom": 800,
       "yoy": 4,
       "rising": true,
       "score": 202
     },
     {
-      "keyword": "dining table christmas decor",
+      "keyword": "stair garland",
       "niche": "home decor",
       "pop": 91,
       "mom": 700,
-      "yoy": -20,
+      "yoy": 20,
       "rising": true,
       "score": 201
     },
     {
-      "keyword": "stair garland",
+      "keyword": "decoraciones para árboles de navidad",
       "niche": "home decor",
-      "pop": 90,
-      "mom": 900,
-      "yoy": 10,
+      "pop": 88,
+      "mom": 10001,
+      "yoy": 10001,
       "rising": true,
-      "score": 200
+      "score": 198
     },
     {
-      "keyword": "white tree decorations",
+      "keyword": "entry table christmas decor ideas",
       "niche": "home decor",
-      "pop": 85,
+      "pop": 88,
       "mom": 700,
-      "yoy": 200,
+      "yoy": -50,
       "rising": true,
-      "score": 195
-    },
-    {
-      "keyword": "front door garland",
-      "niche": "home decor",
-      "pop": 84,
-      "mom": 800,
-      "yoy": 0,
-      "rising": true,
-      "score": 194
-    },
-    {
-      "keyword": "christmas mantle ideas",
-      "niche": "home decor",
-      "pop": 93,
-      "mom": 400,
-      "yoy": 200,
-      "rising": false,
-      "score": 193
+      "score": 198
     },
     {
       "keyword": "front porch christmas decor ideas",
       "niche": "home decor",
-      "pop": 92,
-      "mom": 500,
+      "pop": 94,
+      "mom": 400,
       "yoy": 70,
       "rising": false,
+      "score": 194
+    },
+    {
+      "keyword": "school hallway christmas decorations",
+      "niche": "home decor",
+      "pop": 84,
+      "mom": 800,
+      "yoy": 10,
+      "rising": false,
+      "score": 194
+    },
+    {
+      "keyword": "front door garland",
+      "niche": "home decor",
+      "pop": 82,
+      "mom": 700,
+      "yoy": 0,
+      "rising": true,
       "score": 192
     },
     {
       "keyword": "christmas table decor 2026",
       "niche": "home",
-      "pop": 80,
+      "pop": 82,
       "mom": 2000,
       "yoy": 10001,
       "rising": true,
+      "score": 192
+    },
+    {
+      "keyword": "christmas mantle ideas",
+      "niche": "home decor",
+      "pop": 90,
+      "mom": 300,
+      "yoy": 200,
+      "rising": false,
       "score": 190
     },
     {
       "keyword": "doorway garland",
       "niche": "home decor",
       "pop": 79,
-      "mom": 1000,
+      "mom": 900,
       "yoy": 20,
       "rising": true,
       "score": 189
     },
     {
-      "keyword": "christmas window art",
+      "keyword": "chimney christmas decor",
       "niche": "home decor",
-      "pop": 77,
-      "mom": 1000,
-      "yoy": -20,
-      "rising": true,
-      "score": 187
+      "pop": 79,
+      "mom": 700,
+      "yoy": -30,
+      "rising": false,
+      "score": 189
     },
     {
       "keyword": "bows on cabinets",
       "niche": "home decor",
       "pop": 77,
-      "mom": 900,
+      "mom": 700,
       "yoy": 200,
       "rising": true,
       "score": 187
     },
     {
-      "keyword": "christmas wreath",
-      "niche": "home",
-      "pop": 87,
-      "mom": 300,
-      "yoy": 50,
+      "keyword": "whimsical christmas aesthetic",
+      "niche": "home decor",
+      "pop": 77,
+      "mom": 700,
+      "yoy": 500,
+      "rising": true,
+      "score": 187
+    },
+    {
+      "keyword": "christmas window drawing",
+      "niche": "home decor",
+      "pop": 77,
+      "mom": 1000,
+      "yoy": 100,
       "rising": false,
       "score": 187
     },
     {
-      "keyword": "garland on mantle",
-      "niche": "home decor",
-      "pop": 76,
-      "mom": 2000,
-      "yoy": 6,
-      "rising": true,
-      "score": 186
-    },
-    {
-      "keyword": "garland on staircase",
-      "niche": "home decor",
-      "pop": 76,
-      "mom": 1000,
-      "yoy": 400,
-      "rising": true,
-      "score": 186
-    },
-    {
-      "keyword": "office door decorating contest",
-      "niche": "home decor",
-      "pop": 76,
-      "mom": 900,
-      "yoy": 90,
-      "rising": true,
-      "score": 186
-    },
-    {
-      "keyword": "cardboard gingerbread house template",
-      "niche": "home",
-      "pop": 76,
-      "mom": 1000,
-      "yoy": 600,
-      "rising": true,
-      "score": 186
-    },
-    {
-      "keyword": "christmas classroom decor",
+      "keyword": "winter window art",
       "niche": "home decor",
       "pop": 75,
-      "mom": 800,
-      "yoy": 50,
+      "mom": 2500,
+      "yoy": 300,
       "rising": true,
       "score": 185
     },
     {
-      "keyword": "yule crafts",
-      "niche": "home",
+      "keyword": "garland on mantle",
+      "niche": "home decor",
+      "pop": 75,
+      "mom": 2000,
+      "yoy": 7,
+      "rising": true,
+      "score": 185
+    },
+    {
+      "keyword": "christmas window art",
+      "niche": "home decor",
+      "pop": 75,
+      "mom": 900,
+      "yoy": -20,
+      "rising": true,
+      "score": 185
+    },
+    {
+      "keyword": "small front porch christmas decor ideas",
+      "niche": "home decor",
+      "pop": 75,
+      "mom": 700,
+      "yoy": -60,
+      "rising": true,
+      "score": 185
+    },
+    {
+      "keyword": "garland on staircase",
+      "niche": "home decor",
       "pop": 74,
-      "mom": 1500,
-      "yoy": 200,
+      "mom": 900,
+      "yoy": 400,
       "rising": true,
       "score": 184
     },
     {
-      "keyword": "coffee table christmas decor ideas",
+      "keyword": "classroom christmas decor",
+      "niche": "home decor",
+      "pop": 74,
+      "mom": 800,
+      "yoy": 10,
+      "rising": true,
+      "score": 184
+    },
+    {
+      "keyword": "whimsical holiday",
+      "niche": "home",
+      "pop": 84,
+      "mom": 900,
+      "yoy": 10001,
+      "rising": false,
+      "score": 184
+    },
+    {
+      "keyword": "winter wonderland hallway decorations",
+      "niche": "home decor",
+      "pop": 73,
+      "mom": 1000,
+      "yoy": 600,
+      "rising": true,
+      "score": 183
+    },
+    {
+      "keyword": "diy tree collar",
       "niche": "home decor",
       "pop": 73,
       "mom": 900,
@@ -192,112 +210,112 @@
       "score": 183
     },
     {
-      "keyword": "christmas tree ideas 2026",
+      "keyword": "christmas door decorating",
       "niche": "home decor",
-      "pop": 83,
-      "mom": 300,
+      "pop": 72,
+      "mom": 800,
+      "yoy": 50,
+      "rising": true,
+      "score": 182
+    },
+    {
+      "keyword": "kawaii ephemera",
+      "niche": "home",
+      "pop": 72,
+      "mom": 10001,
       "yoy": 10001,
+      "rising": true,
+      "score": 182
+    },
+    {
+      "keyword": "yule crafts",
+      "niche": "home",
+      "pop": 72,
+      "mom": 1500,
+      "yoy": 200,
+      "rising": true,
+      "score": 182
+    },
+    {
+      "keyword": "christmas wreath",
+      "niche": "home",
+      "pop": 82,
+      "mom": 300,
+      "yoy": 50,
       "rising": false,
-      "score": 183
+      "score": 182
     },
     {
       "keyword": "christmas coffee table decor trays",
       "niche": "home decor",
-      "pop": 72,
-      "mom": 2000,
+      "pop": 71,
+      "mom": 1500,
       "yoy": 100,
       "rising": true,
-      "score": 182
+      "score": 181
+    },
+    {
+      "keyword": "christmas doorway ideas",
+      "niche": "home decor",
+      "pop": 71,
+      "mom": 1500,
+      "yoy": 1500,
+      "rising": true,
+      "score": 181
     },
     {
       "keyword": "christmas wallpaper stripes",
       "niche": "home decor",
-      "pop": 72,
-      "mom": 1500,
+      "pop": 71,
+      "mom": 1000,
       "yoy": 600,
       "rising": true,
-      "score": 182
-    },
-    {
-      "keyword": "winter window art",
-      "niche": "home decor",
-      "pop": 71,
-      "mom": 3000,
-      "yoy": 300,
-      "rising": true,
       "score": 181
     },
     {
-      "keyword": "christmas door decorating",
+      "keyword": "coffee table christmas decor ideas",
       "niche": "home decor",
-      "pop": 71,
-      "mom": 900,
-      "yoy": 50,
-      "rising": true,
-      "score": 181
-    },
-    {
-      "keyword": "nutcracker",
-      "niche": "holidays",
-      "pop": 81,
-      "mom": 400,
-      "yoy": 30,
-      "rising": false,
-      "score": 181
-    },
-    {
-      "keyword": "christmas mantle 2026",
-      "niche": "home decor",
-      "pop": 69,
-      "mom": 10001,
-      "yoy": 10001,
-      "rising": true,
-      "score": 179
-    },
-    {
-      "keyword": "snowman door",
-      "niche": "home decor",
-      "pop": 69,
-      "mom": 1500,
-      "yoy": 100,
-      "rising": true,
-      "score": 179
-    },
-    {
-      "keyword": "tree topper ideas",
-      "niche": "home decor",
-      "pop": 69,
-      "mom": 1000,
-      "yoy": -30,
-      "rising": true,
-      "score": 179
-    },
-    {
-      "keyword": "mantle christmas decor ideas",
-      "niche": "home decor",
-      "pop": 69,
-      "mom": 1000,
+      "pop": 70,
+      "mom": 700,
       "yoy": -40,
       "rising": true,
-      "score": 179
+      "score": 180
     },
     {
-      "keyword": "christmas classroom door ideas",
-      "niche": "home",
+      "keyword": "office door decorating contest",
+      "niche": "home decor",
       "pop": 69,
-      "mom": 1000,
+      "mom": 900,
       "yoy": 90,
       "rising": true,
       "score": 179
     },
     {
-      "keyword": "friendsgiving",
-      "niche": "holidays",
-      "pop": 79,
-      "mom": 300,
-      "yoy": 10,
+      "keyword": "window painting christmas",
+      "niche": "home decor",
+      "pop": 69,
+      "mom": 1500,
+      "yoy": -10,
       "rising": false,
       "score": 179
+    },
+    {
+      "keyword": "nutcracker",
+      "niche": "holidays",
+      "pop": 79,
+      "mom": 400,
+      "yoy": 30,
+      "rising": false,
+      "score": 179
+    },
+    {
+      "keyword": "christmas mantle 2026",
+      "niche": "home decor",
+      "pop": 68,
+      "mom": 10001,
+      "yoy": 10001,
+      "rising": true,
+      "score": 178
     },
     {
       "keyword": "chandelier christmas decor",
@@ -309,184 +327,148 @@
       "score": 178
     },
     {
-      "keyword": "cozy christmas wallpaper",
+      "keyword": "tree topper ideas",
       "niche": "home decor",
-      "pop": 68,
-      "mom": 1000,
-      "yoy": 70,
+      "pop": 67,
+      "mom": 900,
+      "yoy": -30,
       "rising": true,
-      "score": 178
+      "score": 177
     },
     {
-      "keyword": "small front porch christmas decor ideas",
+      "keyword": "mantle christmas decor ideas",
       "niche": "home decor",
-      "pop": 68,
+      "pop": 67,
       "mom": 800,
-      "yoy": -60,
+      "yoy": -40,
       "rising": true,
-      "score": 178
+      "score": 177
     },
     {
-      "keyword": "kawaii ephemera",
-      "niche": "home",
-      "pop": 68,
-      "mom": 10001,
-      "yoy": 10001,
-      "rising": true,
-      "score": 178
-    },
-    {
-      "keyword": "winter wonderland hallway decorations",
+      "keyword": "snowman door",
       "niche": "home decor",
-      "pop": 67,
-      "mom": 1500,
-      "yoy": 600,
+      "pop": 66,
+      "mom": 900,
+      "yoy": 100,
       "rising": true,
-      "score": 177
-    },
-    {
-      "keyword": "turkey charcuterie board ideas",
-      "niche": "home",
-      "pop": 67,
-      "mom": 2000,
-      "yoy": 20,
-      "rising": true,
-      "score": 177
+      "score": 176
     },
     {
       "keyword": "stocking hanging ideas",
       "niche": "home decor",
-      "pop": 66,
-      "mom": 1500,
+      "pop": 65,
+      "mom": 1000,
       "yoy": 90,
       "rising": true,
-      "score": 176
+      "score": 175
     },
     {
-      "keyword": "thanksgiving crafts",
-      "niche": "home",
-      "pop": 76,
-      "mom": 400,
-      "yoy": -30,
-      "rising": false,
-      "score": 176
-    },
-    {
-      "keyword": "christmas hat",
-      "niche": "home",
-      "pop": 76,
-      "mom": 700,
-      "yoy": 90,
-      "rising": false,
-      "score": 176
-    },
-    {
-      "keyword": "diy tree collar",
+      "keyword": "christmas coffee table ideas",
       "niche": "home decor",
       "pop": 65,
       "mom": 1000,
-      "yoy": -40,
+      "yoy": 600,
       "rising": true,
       "score": 175
+    },
+    {
+      "keyword": "gingerbread door",
+      "niche": "home decor",
+      "pop": 64,
+      "mom": 1000,
+      "yoy": 0,
+      "rising": true,
+      "score": 174
     },
     {
       "keyword": "mantel christmas decor",
       "niche": "home decor",
-      "pop": 65,
-      "mom": 800,
+      "pop": 64,
+      "mom": 700,
       "yoy": 60,
       "rising": true,
-      "score": 175
-    },
-    {
-      "keyword": "cozy christmas coloring pages",
-      "niche": "home",
-      "pop": 65,
-      "mom": 1000,
-      "yoy": 70,
-      "rising": true,
-      "score": 175
-    },
-    {
-      "keyword": "thanksgiving crafts for kids",
-      "niche": "home",
-      "pop": 75,
-      "mom": 400,
-      "yoy": 0,
-      "rising": false,
-      "score": 175
-    },
-    {
-      "keyword": "classroom christmas door",
-      "niche": "home",
-      "pop": 65,
-      "mom": 1500,
-      "yoy": 40,
-      "rising": false,
-      "score": 175
-    },
-    {
-      "keyword": "friendsgiving ideas",
-      "niche": "holidays",
-      "pop": 74,
-      "mom": 400,
-      "yoy": 30,
-      "rising": false,
       "score": 174
+    },
+    {
+      "keyword": "holiday door decorating contest",
+      "niche": "home decor",
+      "pop": 63,
+      "mom": 1000,
+      "yoy": 20,
+      "rising": true,
+      "score": 173
     },
     {
       "keyword": "tree decorating ideas",
       "niche": "home decor",
       "pop": 63,
-      "mom": 1000,
+      "mom": 900,
       "yoy": -7,
       "rising": true,
       "score": 173
     },
     {
-      "keyword": "turkey charcuterie board",
-      "niche": "home",
-      "pop": 63,
-      "mom": 3000,
-      "yoy": -40,
-      "rising": true,
-      "score": 173
-    },
-    {
-      "keyword": "christmas coloring sheet",
+      "keyword": "gingerbread classroom door",
       "niche": "home",
       "pop": 63,
       "mom": 1500,
-      "yoy": 80,
+      "yoy": -20,
       "rising": true,
       "score": 173
     },
     {
-      "keyword": "turkey craft",
+      "keyword": "thanksgiving crafts for kids",
       "niche": "home",
       "pop": 73,
-      "mom": 700,
-      "yoy": -2,
+      "mom": 300,
+      "yoy": -4,
       "rising": false,
       "score": 173
     },
     {
-      "keyword": "window painting christmas",
-      "niche": "home",
-      "pop": 63,
-      "mom": 2000,
-      "yoy": -10,
+      "keyword": "cozy christmas wallpaper",
+      "niche": "home decor",
+      "pop": 62,
+      "mom": 700,
+      "yoy": 70,
+      "rising": true,
+      "score": 172
+    },
+    {
+      "keyword": "grinch door",
+      "niche": "home decor",
+      "pop": 62,
+      "mom": 800,
+      "yoy": 10,
       "rising": false,
-      "score": 173
+      "score": 172
+    },
+    {
+      "keyword": "paper bag snowflakes",
+      "niche": "home",
+      "pop": 62,
+      "mom": 1000,
+      "yoy": -6,
+      "rising": true,
+      "score": 172
+    },
+    {
+      "keyword": "thanksgiving crafts",
+      "niche": "home",
+      "pop": 72,
+      "mom": 300,
+      "yoy": -40,
+      "rising": false,
+      "score": 172
     },
     {
       "keyword": "christmas tree inspo 2026",
       "niche": "home decor",
-      "pop": 62,
-      "mom": 2500,
+      "pop": 61,
+      "mom": 2000,
       "yoy": 10001,
       "rising": true,
-      "score": 172
+      "score": 171
     },
     {
       "keyword": "christmas lights",
@@ -498,84 +480,102 @@
       "score": 171
     },
     {
-      "keyword": "christmas table decor ideas",
-      "niche": "home decor",
-      "pop": 71,
-      "mom": 600,
-      "yoy": 400,
-      "rising": false,
-      "score": 171
-    },
-    {
-      "keyword": "diy tree topper",
+      "keyword": "christmas coloring sheet",
       "niche": "home",
       "pop": 61,
       "mom": 1000,
-      "yoy": 0,
+      "yoy": 80,
       "rising": true,
       "score": 171
+    },
+    {
+      "keyword": "classroom christmas door",
+      "niche": "home decor",
+      "pop": 60,
+      "mom": 1500,
+      "yoy": 30,
+      "rising": true,
+      "score": 170
+    },
+    {
+      "keyword": "thanksgiving napkin folding",
+      "niche": "home",
+      "pop": 60,
+      "mom": 1500,
+      "yoy": -50,
+      "rising": true,
+      "score": 170
+    },
+    {
+      "keyword": "snowflake paper",
+      "niche": "home",
+      "pop": 60,
+      "mom": 1000,
+      "yoy": 60,
+      "rising": true,
+      "score": 170
     },
     {
       "keyword": "stocking stuffer ideas",
       "niche": "home",
-      "pop": 71,
+      "pop": 69,
       "mom": 500,
       "yoy": 200,
       "rising": false,
-      "score": 171
+      "score": 169
+    },
+    {
+      "keyword": "friendsgiving ideas",
+      "niche": "holidays",
+      "pop": 69,
+      "mom": 300,
+      "yoy": 20,
+      "rising": false,
+      "score": 169
+    },
+    {
+      "keyword": "friendsgiving banner",
+      "niche": "holidays",
+      "pop": 69,
+      "mom": 800,
+      "yoy": 30,
+      "rising": false,
+      "score": 169
     },
     {
       "keyword": "christmas center table ideas",
       "niche": "home decor",
-      "pop": 60,
+      "pop": 58,
       "mom": 2000,
-      "yoy": 6500,
+      "yoy": 7000,
       "rising": true,
-      "score": 170
+      "score": 168
     },
     {
-      "keyword": "friendsgiving food ideas",
-      "niche": "holidays",
-      "pop": 70,
-      "mom": 600,
-      "yoy": -10,
-      "rising": false,
-      "score": 170
-    },
-    {
-      "keyword": "cabinet christmas decor",
-      "niche": "home decor",
-      "pop": 59,
-      "mom": 800,
-      "yoy": -40,
-      "rising": true,
-      "score": 169
-    },
-    {
-      "keyword": "fruit turkey",
-      "niche": "holidays",
-      "pop": 59,
-      "mom": 5000,
-      "yoy": 6,
-      "rising": true,
-      "score": 169
-    },
-    {
-      "keyword": "thanksgiving aesthetic",
-      "niche": "holidays",
-      "pop": 69,
-      "mom": 300,
-      "yoy": 40,
-      "rising": false,
-      "score": 169
-    },
-    {
-      "keyword": "holiday door decorating contest",
+      "keyword": "cardboard gingerbread house",
       "niche": "home decor",
       "pop": 58,
-      "mom": 1500,
-      "yoy": 20,
+      "mom": 900,
+      "yoy": -30,
       "rising": true,
+      "score": 168
+    },
+    {
+      "keyword": "christmas table decor ideas",
+      "niche": "home decor",
+      "pop": 68,
+      "mom": 500,
+      "yoy": 400,
+      "rising": false,
+      "score": 168
+    },
+    {
+      "keyword": "christmas decals bloxburg",
+      "niche": "home decor",
+      "pop": 58,
+      "mom": 800,
+      "yoy": -3,
+      "rising": false,
       "score": 168
     },
     {
@@ -588,11 +588,11 @@
       "score": 168
     },
     {
-      "keyword": "thanksgiving craft",
+      "keyword": "christmas hat",
       "niche": "home",
       "pop": 68,
-      "mom": 600,
-      "yoy": 40,
+      "mom": 400,
+      "yoy": 90,
       "rising": false,
       "score": 168
     },
@@ -600,98 +600,53 @@
       "keyword": "tree ribbon ideas",
       "niche": "home",
       "pop": 58,
-      "mom": 2000,
+      "mom": 1500,
       "yoy": 20,
       "rising": false,
       "score": 168
     },
     {
-      "keyword": "thanksgiving food",
-      "niche": "holidays",
-      "pop": 68,
-      "mom": 500,
-      "yoy": -20,
+      "keyword": "christmas office door decorating contest",
+      "niche": "home decor",
+      "pop": 57,
+      "mom": 700,
+      "yoy": -50,
+      "rising": true,
+      "score": 167
+    },
+    {
+      "keyword": "christmas door decorating contest",
+      "niche": "home decor",
+      "pop": 67,
+      "mom": 600,
+      "yoy": 10,
       "rising": false,
-      "score": 168
-    },
-    {
-      "keyword": "holiday classroom doors",
-      "niche": "home",
-      "pop": 57,
-      "mom": 2000,
-      "yoy": 100,
-      "rising": true,
       "score": 167
     },
     {
-      "keyword": "december bulliten boards",
-      "niche": "home",
+      "keyword": "paper christmas tree wall",
+      "niche": "home decor",
       "pop": 57,
       "mom": 2000,
-      "yoy": 6500,
-      "rising": true,
-      "score": 167
-    },
-    {
-      "keyword": "paper bag snowflakes",
-      "niche": "home",
-      "pop": 57,
-      "mom": 1000,
-      "yoy": -7,
-      "rising": true,
+      "yoy": 50,
+      "rising": false,
       "score": 167
     },
     {
       "keyword": "bloxburg christmas decals",
       "niche": "home decor",
       "pop": 56,
-      "mom": 1500,
-      "yoy": 10,
-      "rising": true,
-      "score": 166
-    },
-    {
-      "keyword": "gingerbread door",
-      "niche": "home decor",
-      "pop": 56,
       "mom": 1000,
-      "yoy": 0,
+      "yoy": 9,
       "rising": true,
       "score": 166
     },
     {
-      "keyword": "thanksgiving table",
-      "niche": "home decor",
-      "pop": 66,
-      "mom": 400,
-      "yoy": 30,
-      "rising": false,
-      "score": 166
-    },
-    {
-      "keyword": "christmas bulliten boards",
+      "keyword": "holiday classroom doors",
       "niche": "home",
-      "pop": 56,
-      "mom": 3000,
-      "yoy": 1000,
-      "rising": true,
-      "score": 166
-    },
-    {
-      "keyword": "thanksgiving coloring pages",
-      "niche": "home",
-      "pop": 66,
-      "mom": 1000,
-      "yoy": 2,
-      "rising": false,
-      "score": 166
-    },
-    {
-      "keyword": "cardboard gingerbread house",
-      "niche": "home decor",
       "pop": 55,
-      "mom": 1000,
-      "yoy": -30,
+      "mom": 2000,
+      "yoy": 100,
       "rising": true,
       "score": 165
     },
@@ -705,346 +660,310 @@
       "score": 165
     },
     {
-      "keyword": "thanksgiving games",
+      "keyword": "thanksgiving craft",
       "niche": "home",
       "pop": 65,
-      "mom": 600,
-      "yoy": -5,
+      "mom": 400,
+      "yoy": 40,
       "rising": false,
       "score": 165
     },
     {
-      "keyword": "thanksgiving tablescapes 2026",
+      "keyword": "christmas bulliten boards",
       "niche": "home",
-      "pop": 65,
-      "mom": 300,
-      "yoy": 10001,
-      "rising": false,
-      "score": 165
-    },
-    {
-      "keyword": "friendsgiving banner",
-      "niche": "holidays",
-      "pop": 65,
-      "mom": 900,
-      "yoy": 30,
-      "rising": false,
-      "score": 165
-    },
-    {
-      "keyword": "thanksgiving banner",
-      "niche": "home",
-      "pop": 64,
-      "mom": 700,
-      "yoy": 60,
-      "rising": false,
+      "pop": 54,
+      "mom": 2500,
+      "yoy": 1000,
+      "rising": true,
       "score": 164
     },
     {
-      "keyword": "hanukkah crafts for toddlers",
+      "keyword": "december bulliten boards",
       "niche": "home",
       "pop": 54,
       "mom": 1500,
-      "yoy": 80,
-      "rising": false,
+      "yoy": 6500,
+      "rising": true,
       "score": 164
     },
     {
-      "keyword": "thanksgiving dinner",
-      "niche": "holidays",
-      "pop": 64,
-      "mom": 500,
-      "yoy": 20,
-      "rising": false,
+      "keyword": "paper snowflake patterns",
+      "niche": "home",
+      "pop": 54,
+      "mom": 1500,
+      "yoy": -3,
+      "rising": true,
       "score": 164
-    },
-    {
-      "keyword": "christmas chalkboard",
-      "niche": "home decor",
-      "pop": 53,
-      "mom": 2000,
-      "yoy": 9,
-      "rising": true,
-      "score": 163
-    },
-    {
-      "keyword": "huss huss",
-      "niche": "home decor",
-      "pop": 53,
-      "mom": 1500,
-      "yoy": 10001,
-      "rising": true,
-      "score": 163
-    },
-    {
-      "keyword": "thanksgiving dinner ideas",
-      "niche": "holidays",
-      "pop": 63,
-      "mom": 300,
-      "yoy": 70,
-      "rising": false,
-      "score": 163
-    },
-    {
-      "keyword": "christmas chalkboard ideas",
-      "niche": "home decor",
-      "pop": 52,
-      "mom": 2000,
-      "yoy": 70,
-      "rising": true,
-      "score": 162
-    },
-    {
-      "keyword": "diy snowflakes",
-      "niche": "home decor",
-      "pop": 52,
-      "mom": 800,
-      "yoy": -2,
-      "rising": true,
-      "score": 162
-    },
-    {
-      "keyword": "winter coloring sheets",
-      "niche": "home",
-      "pop": 52,
-      "mom": 1500,
-      "yoy": 70,
-      "rising": false,
-      "score": 162
-    },
-    {
-      "keyword": "gingerbread classroom door",
-      "niche": "home",
-      "pop": 51,
-      "mom": 1500,
-      "yoy": -20,
-      "rising": true,
-      "score": 161
-    },
-    {
-      "keyword": "snowflake tutorial",
-      "niche": "home",
-      "pop": 51,
-      "mom": 1500,
-      "yoy": 60,
-      "rising": false,
-      "score": 161
-    },
-    {
-      "keyword": "thanksgiving food ideas",
-      "niche": "holidays",
-      "pop": 61,
-      "mom": 500,
-      "yoy": 100,
-      "rising": false,
-      "score": 161
-    },
-    {
-      "keyword": "christmas lights background",
-      "niche": "home decor",
-      "pop": 50,
-      "mom": 1500,
-      "yoy": 10,
-      "rising": true,
-      "score": 160
-    },
-    {
-      "keyword": "ribbon on tree",
-      "niche": "home",
-      "pop": 49,
-      "mom": 2000,
-      "yoy": 30,
-      "rising": true,
-      "score": 159
-    },
-    {
-      "keyword": "christmas art for toddlers",
-      "niche": "home",
-      "pop": 49,
-      "mom": 1500,
-      "yoy": 90,
-      "rising": true,
-      "score": 159
     },
     {
       "keyword": "orange garland diy",
       "niche": "home",
-      "pop": 49,
-      "mom": 1500,
+      "pop": 54,
+      "mom": 1000,
       "yoy": -50,
+      "rising": true,
+      "score": 164
+    },
+    {
+      "keyword": "friendsgiving food ideas",
+      "niche": "holidays",
+      "pop": 64,
+      "mom": 500,
+      "yoy": -10,
+      "rising": false,
+      "score": 164
+    },
+    {
+      "keyword": "whimsical christmas garland",
+      "niche": "home decor",
+      "pop": 53,
+      "mom": 2500,
+      "yoy": 700,
+      "rising": true,
+      "score": 163
+    },
+    {
+      "keyword": "gingerbread house cardboard",
+      "niche": "home decor",
+      "pop": 53,
+      "mom": 1000,
+      "yoy": -20,
+      "rising": false,
+      "score": 163
+    },
+    {
+      "keyword": "reindeer handprint craft",
+      "niche": "home",
+      "pop": 52,
+      "mom": 2000,
+      "yoy": 200,
+      "rising": false,
+      "score": 162
+    },
+    {
+      "keyword": "christmas chalkboard",
+      "niche": "home decor",
+      "pop": 51,
+      "mom": 1500,
+      "yoy": 9,
+      "rising": true,
+      "score": 161
+    },
+    {
+      "keyword": "christmas lights wallpaper",
+      "niche": "home decor",
+      "pop": 51,
+      "mom": 900,
+      "yoy": -30,
+      "rising": true,
+      "score": 161
+    },
+    {
+      "keyword": "ribbon on tree",
+      "niche": "home",
+      "pop": 51,
+      "mom": 1500,
+      "yoy": 30,
+      "rising": true,
+      "score": 161
+    },
+    {
+      "keyword": "snowflake cutting pattern",
+      "niche": "home",
+      "pop": 51,
+      "mom": 1500,
+      "yoy": 30,
+      "rising": false,
+      "score": 161
+    },
+    {
+      "keyword": "christmas chalkboard ideas",
+      "niche": "home decor",
+      "pop": 50,
+      "mom": 1500,
+      "yoy": 70,
+      "rising": true,
+      "score": 160
+    },
+    {
+      "keyword": "hanukkah crafts for toddlers",
+      "niche": "home",
+      "pop": 50,
+      "mom": 1500,
+      "yoy": 80,
+      "rising": false,
+      "score": 160
+    },
+    {
+      "keyword": "thanksgiving food",
+      "niche": "holidays",
+      "pop": 60,
+      "mom": 400,
+      "yoy": -20,
+      "rising": false,
+      "score": 160
+    },
+    {
+      "keyword": "thanksgiving dinner ideas",
+      "niche": "holidays",
+      "pop": 60,
+      "mom": 300,
+      "yoy": 70,
+      "rising": false,
+      "score": 160
+    },
+    {
+      "keyword": "christmas coloring pages for kids",
+      "niche": "home",
+      "pop": 49,
+      "mom": 1000,
+      "yoy": 100,
       "rising": true,
       "score": 159
     },
     {
       "keyword": "advent wreath ideas",
       "niche": "home",
-      "pop": 48,
+      "pop": 49,
       "mom": 1000,
       "yoy": 40,
       "rising": true,
-      "score": 158
+      "score": 159
     },
     {
-      "keyword": "paper christmas tree wall",
-      "niche": "home",
-      "pop": 48,
-      "mom": 2000,
-      "yoy": 50,
-      "rising": false,
-      "score": 158
-    },
-    {
-      "keyword": "reindeer handprint craft",
-      "niche": "home",
-      "pop": 48,
-      "mom": 1500,
-      "yoy": 300,
-      "rising": false,
-      "score": 158
-    },
-    {
-      "keyword": "secret santa gift",
-      "niche": "home",
-      "pop": 48,
-      "mom": 1500,
-      "yoy": 50,
-      "rising": false,
-      "score": 158
-    },
-    {
-      "keyword": "christmas office door decorating contest",
+      "keyword": "christmas lights background",
       "niche": "home decor",
-      "pop": 47,
-      "mom": 700,
-      "yoy": -50,
-      "rising": true,
-      "score": 157
-    },
-    {
-      "keyword": "paper snowflake patterns",
-      "niche": "home",
-      "pop": 47,
+      "pop": 48,
       "mom": 1500,
-      "yoy": -3,
-      "rising": true,
-      "score": 157
-    },
-    {
-      "keyword": "christmas door decorating contest",
-      "niche": "home decor",
-      "pop": 56,
-      "mom": 600,
       "yoy": 10,
-      "rising": false,
-      "score": 156
-    },
-    {
-      "keyword": "how to make paper snowflakes",
-      "niche": "home",
-      "pop": 46,
-      "mom": 1000,
-      "yoy": 0,
       "rising": true,
-      "score": 156
+      "score": 158
     },
     {
-      "keyword": "snowflake cutting pattern",
-      "niche": "home",
-      "pop": 46,
-      "mom": 2000,
-      "yoy": 20,
-      "rising": false,
-      "score": 156
-    },
-    {
-      "keyword": "thanksgiving cookies",
-      "niche": "holidays",
-      "pop": 56,
-      "mom": 700,
-      "yoy": -10,
-      "rising": false,
-      "score": 156
-    },
-    {
-      "keyword": "christmas lights wallpaper",
+      "keyword": "thanksgiving table",
       "niche": "home decor",
-      "pop": 45,
-      "mom": 1000,
-      "yoy": -30,
-      "rising": true,
-      "score": 155
-    },
-    {
-      "keyword": "thanksgiving napkin folding",
-      "niche": "home",
-      "pop": 45,
-      "mom": 1500,
-      "yoy": -50,
-      "rising": true,
-      "score": 155
-    },
-    {
-      "keyword": "christmas plaid wallpaper",
-      "niche": "home decor",
-      "pop": 44,
-      "mom": 800,
-      "yoy": -10,
-      "rising": true,
-      "score": 154
-    },
-    {
-      "keyword": "christmas tablescapes 2026",
-      "niche": "home",
-      "pop": 44,
-      "mom": 4000,
-      "yoy": 10001,
-      "rising": true,
-      "score": 154
+      "pop": 58,
+      "mom": 300,
+      "yoy": 30,
+      "rising": false,
+      "score": 158
     },
     {
       "keyword": "gingerbread craft",
       "niche": "home",
-      "pop": 44,
-      "mom": 1000,
+      "pop": 48,
+      "mom": 1500,
       "yoy": 20,
       "rising": true,
-      "score": 154
+      "score": 158
+    },
+    {
+      "keyword": "popsicle stick ornaments",
+      "niche": "home",
+      "pop": 48,
+      "mom": 1000,
+      "yoy": 30,
+      "rising": true,
+      "score": 158
+    },
+    {
+      "keyword": "thanksgiving banner",
+      "niche": "home",
+      "pop": 58,
+      "mom": 500,
+      "yoy": 60,
+      "rising": false,
+      "score": 158
+    },
+    {
+      "keyword": "thanksgiving dinner",
+      "niche": "holidays",
+      "pop": 58,
+      "mom": 400,
+      "yoy": 20,
+      "rising": false,
+      "score": 158
+    },
+    {
+      "keyword": "christmas art for toddlers",
+      "niche": "home",
+      "pop": 47,
+      "mom": 1500,
+      "yoy": 90,
+      "rising": true,
+      "score": 157
+    },
+    {
+      "keyword": "thanksgiving games",
+      "niche": "home",
+      "pop": 57,
+      "mom": 500,
+      "yoy": -6,
+      "rising": false,
+      "score": 157
+    },
+    {
+      "keyword": "thanksgiving coloring pages",
+      "niche": "home",
+      "pop": 57,
+      "mom": 600,
+      "yoy": 0,
+      "rising": false,
+      "score": 157
+    },
+    {
+      "keyword": "thanksgiving food ideas",
+      "niche": "holidays",
+      "pop": 57,
+      "mom": 400,
+      "yoy": 100,
+      "rising": false,
+      "score": 157
     },
     {
       "keyword": "turkey disguise project",
       "niche": "home",
-      "pop": 54,
-      "mom": 1500,
-      "yoy": -1,
+      "pop": 56,
+      "mom": 1000,
+      "yoy": -3,
       "rising": false,
-      "score": 154
+      "score": 156
+    },
+    {
+      "keyword": "snowman door decoration",
+      "niche": "home decor",
+      "pop": 45,
+      "mom": 1000,
+      "yoy": 0,
+      "rising": true,
+      "score": 155
     },
     {
       "keyword": "hot pink christmas nails",
       "niche": "holidays",
-      "pop": 44,
-      "mom": 6500,
+      "pop": 45,
+      "mom": 5500,
       "yoy": 100,
       "rising": false,
-      "score": 154
+      "score": 155
     },
     {
-      "keyword": "thanksgiving appetizers",
-      "niche": "holidays",
-      "pop": 53,
-      "mom": 600,
-      "yoy": -40,
-      "rising": false,
+      "keyword": "christmas tablescapes 2026",
+      "niche": "home",
+      "pop": 43,
+      "mom": 4000,
+      "yoy": 10001,
+      "rising": true,
       "score": 153
     },
     {
-      "keyword": "thanksgiving charcuterie board ideas",
-      "niche": "holidays",
-      "pop": 53,
-      "mom": 1000,
-      "yoy": 80,
+      "keyword": "painted gingerbread houses",
+      "niche": "home decor",
+      "pop": 42,
+      "mom": 700,
+      "yoy": -30,
       "rising": false,
-      "score": 153
+      "score": 152
     },
     {
       "keyword": "winter activities preschool",
@@ -1056,301 +975,382 @@
       "score": 152
     },
     {
-      "keyword": "thanksgiving desserts",
-      "niche": "holidays",
-      "pop": 52,
-      "mom": 900,
-      "yoy": -40,
-      "rising": false,
+      "keyword": "ornament painting ideas",
+      "niche": "home",
+      "pop": 42,
+      "mom": 1500,
+      "yoy": 20,
+      "rising": true,
       "score": 152
+    },
+    {
+      "keyword": "thanksgiving cookies",
+      "niche": "holidays",
+      "pop": 51,
+      "mom": 600,
+      "yoy": -10,
+      "rising": false,
+      "score": 151
+    },
+    {
+      "keyword": "santa handprint craft",
+      "niche": "home",
+      "pop": 40,
+      "mom": 2000,
+      "yoy": 60,
+      "rising": false,
+      "score": 150
+    },
+    {
+      "keyword": "gingerbread house door",
+      "niche": "home decor",
+      "pop": 39,
+      "mom": 1000,
+      "yoy": -10,
+      "rising": false,
+      "score": 149
+    },
+    {
+      "keyword": "ornament decorating ideas",
+      "niche": "home decor",
+      "pop": 39,
+      "mom": 1000,
+      "yoy": -2,
+      "rising": false,
+      "score": 149
     },
     {
       "keyword": "christmas outfits women 2026",
       "niche": "holidays",
-      "pop": 41,
+      "pop": 39,
       "mom": 6000,
       "yoy": 10001,
       "rising": true,
-      "score": 151
-    },
-    {
-      "keyword": "thanksgiving dessert ideas",
-      "niche": "holidays",
-      "pop": 51,
-      "mom": 1000,
-      "yoy": 100,
-      "rising": false,
-      "score": 151
-    },
-    {
-      "keyword": "thanksgiving dessert",
-      "niche": "holidays",
-      "pop": 50,
-      "mom": 1500,
-      "yoy": 40,
-      "rising": false,
-      "score": 150
-    },
-    {
-      "keyword": "thanksgiving dessert recipes",
-      "niche": "holidays",
-      "pop": 50,
-      "mom": 1000,
-      "yoy": 200,
-      "rising": false,
-      "score": 150
-    },
-    {
-      "keyword": "snowman door decoration",
-      "niche": "home decor",
-      "pop": 39,
-      "mom": 1500,
-      "yoy": 0,
-      "rising": true,
       "score": 149
     },
     {
-      "keyword": "ornament painting ideas",
-      "niche": "home",
-      "pop": 39,
-      "mom": 1500,
-      "yoy": 10,
-      "rising": true,
-      "score": 149
-    },
-    {
-      "keyword": "christmas white board ideas",
-      "niche": "home",
-      "pop": 39,
-      "mom": 2500,
-      "yoy": 7,
-      "rising": false,
-      "score": 149
-    },
-    {
-      "keyword": "thanksgiving appetizers ideas",
+      "keyword": "thanksgiving appetizers",
       "niche": "holidays",
       "pop": 49,
-      "mom": 1500,
-      "yoy": 5500,
-      "rising": false,
-      "score": 149
-    },
-    {
-      "keyword": "thanksgiving drinks",
-      "niche": "holidays",
-      "pop": 49,
-      "mom": 1500,
-      "yoy": 3,
+      "mom": 500,
+      "yoy": -40,
       "rising": false,
       "score": 149
     },
     {
       "keyword": "grinch",
       "niche": "holidays",
-      "pop": 46,
+      "pop": 49,
       "mom": 300,
       "yoy": 1,
       "rising": false,
+      "score": 149
+    },
+    {
+      "keyword": "christmas tree ideas 2026",
+      "niche": "home decor",
+      "pop": 81,
+      "mom": 200,
+      "yoy": 10001,
+      "rising": false,
+      "score": 148
+    },
+    {
+      "keyword": "christmas worksheets",
+      "niche": "home",
+      "pop": 38,
+      "mom": 1500,
+      "yoy": 40,
+      "rising": true,
+      "score": 148
+    },
+    {
+      "keyword": "thanksgiving charcuterie board ideas",
+      "niche": "holidays",
+      "pop": 48,
+      "mom": 1000,
+      "yoy": 80,
+      "rising": false,
+      "score": 148
+    },
+    {
+      "keyword": "grinch door decorations",
+      "niche": "home decor",
+      "pop": 37,
+      "mom": 1000,
+      "yoy": -30,
+      "rising": true,
+      "score": 147
+    },
+    {
+      "keyword": "christmas window painting easy",
+      "niche": "home decor",
+      "pop": 37,
+      "mom": 1500,
+      "yoy": -40,
+      "rising": false,
+      "score": 147
+    },
+    {
+      "keyword": "christmas hand and foot print art",
+      "niche": "home",
+      "pop": 37,
+      "mom": 1500,
+      "yoy": 50,
+      "rising": true,
+      "score": 147
+    },
+    {
+      "keyword": "gingerbread crafts preschool",
+      "niche": "home",
+      "pop": 37,
+      "mom": 1500,
+      "yoy": -7,
+      "rising": false,
+      "score": 147
+    },
+    {
+      "keyword": "thanksgiving desserts",
+      "niche": "holidays",
+      "pop": 47,
+      "mom": 800,
+      "yoy": -40,
+      "rising": false,
+      "score": 147
+    },
+    {
+      "keyword": "thanksgiving dessert recipes",
+      "niche": "holidays",
+      "pop": 47,
+      "mom": 1000,
+      "yoy": 200,
+      "rising": false,
+      "score": 147
+    },
+    {
+      "keyword": "stocking decorating ideas",
+      "niche": "home decor",
+      "pop": 36,
+      "mom": 1500,
+      "yoy": -10,
+      "rising": true,
       "score": 146
     },
     {
-      "keyword": "thanksgiving salad",
-      "niche": "holidays",
-      "pop": 46,
-      "mom": 2000,
-      "yoy": -8,
+      "keyword": "reindeer crafts for kids",
+      "niche": "home",
+      "pop": 36,
+      "mom": 1500,
+      "yoy": 40,
       "rising": false,
       "score": 146
     },
     {
-      "keyword": "burr basket",
+      "keyword": "thanksgiving appetizers ideas",
+      "niche": "holidays",
+      "pop": 46,
+      "mom": 1000,
+      "yoy": 5500,
+      "rising": false,
+      "score": 146
+    },
+    {
+      "keyword": "grinch door decorating contest",
       "niche": "home decor",
+      "pop": 35,
+      "mom": 1500,
+      "yoy": -30,
+      "rising": true,
+      "score": 145
+    },
+    {
+      "keyword": "snowflake craft",
+      "niche": "home",
+      "pop": 35,
+      "mom": 1000,
+      "yoy": -8,
+      "rising": true,
+      "score": 145
+    },
+    {
+      "keyword": "snowflake",
+      "niche": "home",
       "pop": 45,
       "mom": 400,
-      "yoy": -40,
+      "yoy": -6,
       "rising": false,
       "score": 145
     },
     {
-      "keyword": "santa handprint craft",
+      "keyword": "hannukah crafts preschool",
       "niche": "home",
-      "pop": 34,
+      "pop": 35,
+      "mom": 2500,
+      "yoy": 70,
+      "rising": false,
+      "score": 145
+    },
+    {
+      "keyword": "gingerbread activities for preschool",
+      "niche": "home",
+      "pop": 35,
       "mom": 2000,
-      "yoy": 60,
+      "yoy": -30,
       "rising": false,
-      "score": 144
+      "score": 145
     },
     {
-      "keyword": "december chalkboard ideas",
-      "niche": "holidays",
-      "pop": 34,
-      "mom": 4000,
-      "yoy": -20,
+      "keyword": "december coloring pages",
+      "niche": "home",
+      "pop": 35,
+      "mom": 1500,
+      "yoy": 7,
       "rising": false,
-      "score": 144
+      "score": 145
     },
     {
-      "keyword": "thanksgiving hair",
+      "keyword": "thanksgiving prayer",
       "niche": "holidays",
-      "pop": 34,
+      "pop": 35,
       "mom": 4000,
+      "yoy": -8,
+      "rising": true,
+      "score": 145
+    },
+    {
+      "keyword": "thanksgiving dessert",
+      "niche": "holidays",
+      "pop": 45,
+      "mom": 1000,
       "yoy": 40,
       "rising": false,
+      "score": 145
+    },
+    {
+      "keyword": "thanksgiving aesthetic",
+      "niche": "holidays",
+      "pop": 78,
+      "mom": 200,
+      "yoy": 40,
+      "rising": false,
+      "score": 145
+    },
+    {
+      "keyword": "burr basket",
+      "niche": "home decor",
+      "pop": 44,
+      "mom": 300,
+      "yoy": -40,
+      "rising": false,
       "score": 144
     },
     {
-      "keyword": "christmas calendar ideas",
+      "keyword": "elf on the shelf classroom",
       "niche": "home",
+      "pop": 34,
+      "mom": 1500,
+      "yoy": 20,
+      "rising": false,
+      "score": 144
+    },
+    {
+      "keyword": "thanksgiving dessert ideas",
+      "niche": "holidays",
+      "pop": 44,
+      "mom": 1000,
+      "yoy": 100,
+      "rising": false,
+      "score": 144
+    },
+    {
+      "keyword": "door decorating contest christmas",
+      "niche": "home decor",
       "pop": 33,
-      "mom": 2000,
-      "yoy": 30,
+      "mom": 1000,
+      "yoy": -10,
+      "rising": false,
+      "score": 143
+    },
+    {
+      "keyword": "home alone door decorating contest",
+      "niche": "home decor",
+      "pop": 33,
+      "mom": 1000,
+      "yoy": -20,
+      "rising": false,
+      "score": 143
+    },
+    {
+      "keyword": "elf prank ideas",
+      "niche": "holidays",
+      "pop": 33,
+      "mom": 10001,
+      "yoy": 2000,
       "rising": true,
       "score": 143
     },
     {
-      "keyword": "christmas window painting easy",
-      "niche": "home",
+      "keyword": "thanksgiving wishes",
+      "niche": "holidays",
       "pop": 33,
-      "mom": 2000,
-      "yoy": -40,
-      "rising": false,
+      "mom": 7000,
+      "yoy": 8,
+      "rising": true,
       "score": 143
     },
     {
       "keyword": "vintage christmas aesthetic background",
       "niche": "holidays",
       "pop": 33,
-      "mom": 6500,
+      "mom": 6000,
       "yoy": 100,
       "rising": true,
       "score": 143
     },
     {
-      "keyword": "stocking decorating ideas",
-      "niche": "home decor",
-      "pop": 32,
-      "mom": 1500,
-      "yoy": -10,
-      "rising": true,
-      "score": 142
+      "keyword": "thanksgiving drinks",
+      "niche": "holidays",
+      "pop": 43,
+      "mom": 1000,
+      "yoy": 3,
+      "rising": false,
+      "score": 143
+    },
+    {
+      "keyword": "december chalkboard ideas",
+      "niche": "holidays",
+      "pop": 33,
+      "mom": 3500,
+      "yoy": -30,
+      "rising": false,
+      "score": 143
     },
     {
       "keyword": "ralph lauren christmas tree",
       "niche": "home decor",
-      "pop": 76,
+      "pop": 75,
       "mom": 200,
       "yoy": -2,
       "rising": false,
       "score": 142
     },
     {
-      "keyword": "christmas worksheets",
+      "keyword": "christmas calendar ideas",
       "niche": "home",
       "pop": 32,
-      "mom": 1500,
-      "yoy": 50,
-      "rising": true,
-      "score": 142
-    },
-    {
-      "keyword": "gingerbread door decorations",
-      "niche": "home",
-      "pop": 32,
-      "mom": 1000,
-      "yoy": -30,
-      "rising": true,
-      "score": 142
-    },
-    {
-      "keyword": "thanksgiving prayer",
-      "niche": "holidays",
-      "pop": 32,
-      "mom": 4500,
-      "yoy": -8,
-      "rising": true,
-      "score": 142
-    },
-    {
-      "keyword": "snowflake",
-      "niche": "home",
-      "pop": 41,
-      "mom": 400,
-      "yoy": -4,
-      "rising": false,
-      "score": 141
-    },
-    {
-      "keyword": "elf on the shelf first time arrival",
-      "niche": "holidays",
-      "pop": 31,
-      "mom": 4500,
-      "yoy": 50,
-      "rising": true,
-      "score": 141
-    },
-    {
-      "keyword": "90s christmas aesthetic",
-      "niche": "holidays",
-      "pop": 75,
-      "mom": 200,
-      "yoy": 30,
-      "rising": false,
-      "score": 141
-    },
-    {
-      "keyword": "grinch door decorations",
-      "niche": "home decor",
-      "pop": 30,
-      "mom": 1000,
-      "yoy": -30,
-      "rising": true,
-      "score": 140
-    },
-    {
-      "keyword": "gingerbread activities for preschool",
-      "niche": "home",
-      "pop": 30,
       "mom": 2000,
-      "yoy": -20,
-      "rising": false,
-      "score": 140
-    },
-    {
-      "keyword": "thanksgiving captions",
-      "niche": "holidays",
-      "pop": 30,
-      "mom": 10001,
-      "yoy": -30,
+      "yoy": 30,
       "rising": true,
-      "score": 140
+      "score": 142
     },
     {
       "keyword": "thanksgiving messages",
       "niche": "holidays",
-      "pop": 30,
-      "mom": 6000,
+      "pop": 32,
+      "mom": 5500,
       "yoy": -20,
       "rising": true,
-      "score": 140
-    },
-    {
-      "keyword": "thanksgiving eve",
-      "niche": "holidays",
-      "pop": 30,
-      "mom": 5000,
-      "yoy": 40,
-      "rising": true,
-      "score": 140
-    },
-    {
-      "keyword": "elf arrival ideas",
-      "niche": "holidays",
-      "pop": 30,
-      "mom": 4500,
-      "yoy": 200,
-      "rising": true,
-      "score": 140
+      "score": 142
     }
   ]
 }
