@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:40:50.970Z",
+  "generated_at": "2026-12-09T00:52:53.967Z",
   "region": "US",
   "keywords": [
     {
@@ -444,6 +444,15 @@
       "score": 167
     },
     {
+      "keyword": "gingerbread door",
+      "niche": "home decor",
+      "pop": 56,
+      "mom": 900,
+      "yoy": -1,
+      "rising": true,
+      "score": 166
+    },
+    {
       "keyword": "grinch door",
       "niche": "home decor",
       "pop": 56,
@@ -469,15 +478,6 @@
       "yoy": 40,
       "rising": false,
       "score": 166
-    },
-    {
-      "keyword": "gingerbread door",
-      "niche": "home decor",
-      "pop": 55,
-      "mom": 900,
-      "yoy": -1,
-      "rising": true,
-      "score": 165
     },
     {
       "keyword": "gingerbread classroom door",
@@ -907,7 +907,7 @@
       "niche": "holidays",
       "pop": 55,
       "mom": 300,
-      "yoy": 2,
+      "yoy": 1,
       "rising": false,
       "score": 155
     },
@@ -1168,7 +1168,7 @@
       "niche": "home",
       "pop": 37,
       "mom": 1000,
-      "yoy": 1,
+      "yoy": 0,
       "rising": true,
       "score": 147
     },
