@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:12:50.793Z",
+  "generated_at": "2026-12-12T07:09:00.082Z",
   "region": "US",
   "keywords": [
     {
@@ -16,7 +16,7 @@
       "niche": "home decor",
       "pop": 88,
       "mom": 900,
-      "yoy": 9,
+      "yoy": 8,
       "rising": true,
       "score": 198
     },
@@ -81,6 +81,15 @@
       "mom": 600,
       "yoy": 600,
       "rising": true,
+      "score": 193
+    },
+    {
+      "keyword": "classroom christmas decor",
+      "niche": "home decor",
+      "pop": 83,
+      "mom": 400,
+      "yoy": 7,
+      "rising": false,
       "score": 193
     },
     {
@@ -152,15 +161,6 @@
       "pop": 81,
       "mom": 500,
       "yoy": -30,
-      "rising": false,
-      "score": 191
-    },
-    {
-      "keyword": "tree garland",
-      "niche": "home decor",
-      "pop": 81,
-      "mom": 500,
-      "yoy": -20,
       "rising": false,
       "score": 191
     },
@@ -385,7 +385,7 @@
       "niche": "home decor",
       "pop": 69,
       "mom": 300,
-      "yoy": -7,
+      "yoy": -8,
       "rising": false,
       "score": 169
     },
@@ -673,7 +673,7 @@
       "niche": "home decor",
       "pop": 50,
       "mom": 600,
-      "yoy": 60,
+      "yoy": 50,
       "rising": true,
       "score": 160
     },
@@ -696,6 +696,15 @@
       "score": 160
     },
     {
+      "keyword": "grinch",
+      "niche": "holidays",
+      "pop": 60,
+      "mom": 300,
+      "yoy": 1,
+      "rising": false,
+      "score": 160
+    },
+    {
       "keyword": "snowman door decoration",
       "niche": "home decor",
       "pop": 49,
@@ -710,15 +719,6 @@
       "pop": 49,
       "mom": 1500,
       "yoy": -30,
-      "rising": false,
-      "score": 159
-    },
-    {
-      "keyword": "grinch",
-      "niche": "holidays",
-      "pop": 59,
-      "mom": 300,
-      "yoy": 1,
       "rising": false,
       "score": 159
     },
@@ -1155,15 +1155,6 @@
       "score": 148
     },
     {
-      "keyword": "december journal ideas",
-      "niche": "home",
-      "pop": 38,
-      "mom": 1000,
-      "yoy": -20,
-      "rising": false,
-      "score": 148
-    },
-    {
       "keyword": "elf arrival ideas",
       "niche": "holidays",
       "pop": 38,
@@ -1299,15 +1290,6 @@
       "score": 145
     },
     {
-      "keyword": "display christmas cards",
-      "niche": "home decor",
-      "pop": 34,
-      "mom": 1000,
-      "yoy": -8,
-      "rising": false,
-      "score": 144
-    },
-    {
       "keyword": "ornament crafts for kids",
       "niche": "home",
       "pop": 34,
@@ -1351,6 +1333,24 @@
       "yoy": -30,
       "rising": true,
       "score": 144
+    },
+    {
+      "keyword": "welcome back elf ideas",
+      "niche": "holidays",
+      "pop": 34,
+      "mom": 2500,
+      "yoy": 100,
+      "rising": true,
+      "score": 144
+    },
+    {
+      "keyword": "display christmas cards",
+      "niche": "home decor",
+      "pop": 33,
+      "mom": 1000,
+      "yoy": -8,
+      "rising": false,
+      "score": 143
     }
   ]
 }
