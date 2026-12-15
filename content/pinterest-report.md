@@ -1,10 +1,10 @@
-# Pinterest weekly report — 2026-12-07
+# Pinterest weekly report — 2026-12-15
 
 **Last 30 days**
 
 | Impressions | Saves | Pin clicks | Outbound clicks | Save rate | Outbound CTR |
 |---|---|---|---|---|---|
-| 107 | 0 | 2 | 1 | 0.00% | 0.93% |
+| 80 | 0 | 2 | 1 | 0.00% | 1.25% |
 
 **Diagnosis (strategy decision rules)**
 
