@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:04:20.651Z",
+  "generated_at": "2026-12-16T22:15:45.528Z",
   "region": "US",
   "keywords": [
     {
@@ -430,7 +430,7 @@
       "niche": "holidays",
       "pop": 55,
       "mom": 1500,
-      "yoy": 7,
+      "yoy": 6,
       "rising": true,
       "score": 165
     },
@@ -822,15 +822,6 @@
       "score": 158
     },
     {
-      "keyword": "elf jail",
-      "niche": "holidays",
-      "pop": 48,
-      "mom": 6000,
-      "yoy": -4,
-      "rising": false,
-      "score": 158
-    },
-    {
       "keyword": "birthday elf on the shelf ideas",
       "niche": "holidays",
       "pop": 48,
@@ -948,15 +939,6 @@
       "score": 156
     },
     {
-      "keyword": "grinch day",
-      "niche": "home",
-      "pop": 46,
-      "mom": 900,
-      "yoy": 0,
-      "rising": true,
-      "score": 156
-    },
-    {
       "keyword": "boyfriend gift ideas",
       "niche": "home",
       "pop": 89,
@@ -989,6 +971,15 @@
       "pop": 45,
       "mom": 1000,
       "yoy": -9,
+      "rising": true,
+      "score": 155
+    },
+    {
+      "keyword": "grinch day",
+      "niche": "home",
+      "pop": 45,
+      "mom": 900,
+      "yoy": 0,
       "rising": true,
       "score": 155
     },
@@ -1258,7 +1249,7 @@
       "niche": "home decor",
       "pop": 74,
       "mom": 200,
-      "yoy": 5,
+      "yoy": 4,
       "rising": true,
       "score": 150
     },
@@ -1349,6 +1340,15 @@
       "pop": 80,
       "mom": 200,
       "yoy": 400,
+      "rising": false,
+      "score": 147
+    },
+    {
+      "keyword": "snowman crafts preschool",
+      "niche": "home",
+      "pop": 37,
+      "mom": 1000,
+      "yoy": -30,
       "rising": false,
       "score": 147
     }
