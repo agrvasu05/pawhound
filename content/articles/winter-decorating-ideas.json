@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "breed": "Chunky Knit Throw Blanket",
-      "image_query": "chunky knit blanket",
+      "image_query": "knit blanket",
       "description": "A chunky knit throw is the single most effective winter decor item because it adds texture, color and actual warmth at the same time. Drape it over the back of a sofa or fold it over an armchair arm so it looks relaxed but is easy to grab. Cream, oatmeal and gray suit most rooms; a deep green or rust gives a bolder accent. Most are 50 by 60 inches or larger, so check the size before you buy. Chunky weaves can snag on rings or pet claws, so keep them away from rough surfaces. Wash according to the label, usually on a gentle cycle, and dry flat to protect the shape.",
       "best_for": "Living rooms and bedrooms that need warmth and texture quickly",
       "skip_if": "You have a cat or dog that scratches, since loose weaves snag easily",
@@ -49,7 +49,7 @@
     {
       "rank": 5,
       "breed": "Warm White String Lights",
-      "image_query": "warm string lights",
+      "image_query": "fairy lights",
       "description": "Warm white string lights make a room feel softer in the dark months, and they do not carry a holiday theme. Drape them along a mantel, inside a glass jar, along a curtain rod or around a headboard. Battery-powered strands are simple to place and need no outlet. Choose warm white rather than cool white, because the color temperature affects how a room feels. A 10 to 20 foot strand covers most shelves and windows. Look for a timer feature so the lights switch off on their own, and use removable hooks rather than nails to protect walls.",
       "best_for": "Bedrooms, windows and shelves that need soft evening light",
       "skip_if": "You have few outlets and don't want to change batteries often",
@@ -79,7 +79,7 @@
     {
       "rank": 8,
       "breed": "Plaid Table Runner",
-      "image_query": "plaid table runner",
+      "image_query": "plaid tablecloth",
       "description": "A plaid table runner changes the look of a dining table or console in a few seconds and takes up almost no storage space. Buffalo check in black and red looks bold, while gray, cream or green plaid is quieter. Lay it down the center and add a candle group or a bowl on top. A runner 72 inches long fits most six-person tables. Cotton or cotton-blend fabrics wash easily, and a quick iron keeps the folds from showing. Plaid suits January through March, unlike red-and-green prints that signal Christmas. Fold it flat with other linens in spring.",
       "best_for": "Dining tables and consoles that need a quick seasonal change",
       "skip_if": "Your table is small or round and a long runner would hang awkwardly",
