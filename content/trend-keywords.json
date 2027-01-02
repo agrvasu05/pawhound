@@ -1,365 +1,194 @@
 {
-  "generated_at": "2027-01-01T21:24:35.019Z",
+  "generated_at": "2027-01-02T19:32:42.121Z",
   "region": "US",
   "keywords": [
     {
-      "keyword": "christmas sourdough scoring",
-      "niche": "home",
-      "pop": 78,
-      "mom": 600,
-      "yoy": -20,
-      "rising": true,
-      "score": 188
-    },
-    {
-      "keyword": "reindeer footprint art",
-      "niche": "home",
-      "pop": 76,
-      "mom": 1000,
-      "yoy": 500,
-      "rising": true,
-      "score": 186
-    },
-    {
-      "keyword": "easy christmas games",
+      "keyword": "merry christmas cards",
       "niche": "home",
       "pop": 73,
-      "mom": 900,
-      "yoy": -10,
+      "mom": 600,
+      "yoy": 10,
       "rising": true,
       "score": 183
     },
     {
+      "keyword": "funny xmas",
+      "niche": "home",
+      "pop": 70,
+      "mom": 800,
+      "yoy": 200,
+      "rising": true,
+      "score": 180
+    },
+    {
       "keyword": "january bulliten board idea",
       "niche": "home",
-      "pop": 71,
-      "mom": 1500,
-      "yoy": 700,
-      "rising": true,
-      "score": 181
-    },
-    {
-      "keyword": "wrapping paper bow",
-      "niche": "home",
-      "pop": 71,
-      "mom": 700,
-      "yoy": -5,
-      "rising": true,
-      "score": 181
-    },
-    {
-      "keyword": "christmas card for boyfriend",
-      "niche": "home",
-      "pop": 68,
-      "mom": 1000,
-      "yoy": 60,
-      "rising": true,
-      "score": 178
-    },
-    {
-      "keyword": "gingerbread house ideas",
-      "niche": "holidays",
-      "pop": 78,
-      "mom": 300,
-      "yoy": -8,
-      "rising": false,
-      "score": 178
-    },
-    {
-      "keyword": "gold letters",
-      "niche": "home",
-      "pop": 67,
+      "pop": 69,
       "mom": 1500,
       "yoy": 600,
       "rising": true,
-      "score": 177
+      "score": 179
     },
     {
-      "keyword": "christmas card for bf",
+      "keyword": "juegos navideños",
       "niche": "home",
-      "pop": 67,
-      "mom": 900,
-      "yoy": 90,
-      "rising": true,
-      "score": 177
-    },
-    {
-      "keyword": "wrapping paper bag",
-      "niche": "home",
-      "pop": 66,
+      "pop": 69,
       "mom": 1000,
-      "yoy": 1,
+      "yoy": -10,
       "rising": true,
-      "score": 176
-    },
-    {
-      "keyword": "boyfriend christmas card",
-      "niche": "home",
-      "pop": 66,
-      "mom": 1000,
-      "yoy": 50,
-      "rising": true,
-      "score": 176
-    },
-    {
-      "keyword": "how to make a bag out of wrapping paper",
-      "niche": "home",
-      "pop": 66,
-      "mom": 1000,
-      "yoy": -4,
-      "rising": true,
-      "score": 176
-    },
-    {
-      "keyword": "funny xmas",
-      "niche": "home",
-      "pop": 66,
-      "mom": 900,
-      "yoy": 200,
-      "rising": true,
-      "score": 176
-    },
-    {
-      "keyword": "christmas card ideas",
-      "niche": "home",
-      "pop": 76,
-      "mom": 300,
-      "yoy": 60,
-      "rising": false,
-      "score": 176
-    },
-    {
-      "keyword": "white elephant gifts",
-      "niche": "home",
-      "pop": 76,
-      "mom": 300,
-      "yoy": -20,
-      "rising": false,
-      "score": 176
+      "score": 179
     },
     {
       "keyword": "home coffee bar",
       "niche": "home decor",
-      "pop": 65,
-      "mom": 600,
+      "pop": 66,
+      "mom": 500,
       "yoy": 200,
       "rising": true,
-      "score": 175
+      "score": 176
     },
     {
-      "keyword": "white elephant gift ideas",
+      "keyword": "gold letters",
       "niche": "home",
-      "pop": 75,
-      "mom": 400,
-      "yoy": -9,
-      "rising": false,
+      "pop": 65,
+      "mom": 1500,
+      "yoy": 600,
+      "rising": true,
       "score": 175
-    },
-    {
-      "keyword": "jut",
-      "niche": "home decor",
-      "pop": 64,
-      "mom": 500,
-      "yoy": 10001,
-      "rising": true,
-      "score": 174
-    },
-    {
-      "keyword": "christmas card ideas for boyfriend",
-      "niche": "home",
-      "pop": 64,
-      "mom": 1000,
-      "yoy": 60,
-      "rising": true,
-      "score": 174
     },
     {
       "keyword": "kitchen & organization",
       "niche": "home decor",
       "pop": 63,
-      "mom": 2000,
+      "mom": 1500,
       "yoy": 10001,
       "rising": true,
       "score": 173
     },
     {
-      "keyword": "christmas love letter",
-      "niche": "home",
-      "pop": 63,
-      "mom": 900,
-      "yoy": -7,
-      "rising": true,
+      "keyword": "gingerbread house ideas",
+      "niche": "holidays",
+      "pop": 73,
+      "mom": 300,
+      "yoy": -8,
+      "rising": false,
       "score": 173
     },
     {
-      "keyword": "how to wrap presents",
-      "niche": "home",
-      "pop": 62,
-      "mom": 2000,
-      "yoy": 70,
-      "rising": true,
-      "score": 172
-    },
-    {
-      "keyword": "funny elf on the shelf ideas",
-      "niche": "holidays",
-      "pop": 72,
-      "mom": 1500,
-      "yoy": -30,
-      "rising": false,
-      "score": 172
-    },
-    {
-      "keyword": "merry christmas cards",
-      "niche": "home",
-      "pop": 61,
-      "mom": 600,
-      "yoy": 10,
-      "rising": true,
-      "score": 171
-    },
-    {
-      "keyword": "christmas games for family",
-      "niche": "holidays",
-      "pop": 71,
-      "mom": 300,
-      "yoy": -40,
-      "rising": false,
-      "score": 171
-    },
-    {
-      "keyword": "grinch cookies",
-      "niche": "holidays",
-      "pop": 71,
-      "mom": 400,
-      "yoy": -40,
-      "rising": false,
-      "score": 171
-    },
-    {
-      "keyword": "christmas letter for boyfriend",
-      "niche": "home",
-      "pop": 60,
-      "mom": 1500,
-      "yoy": 30,
-      "rising": true,
-      "score": 170
-    },
-    {
-      "keyword": "juegos navideños",
-      "niche": "home",
-      "pop": 59,
-      "mom": 1000,
-      "yoy": -10,
-      "rising": true,
-      "score": 169
-    },
-    {
-      "keyword": "christmas cake",
-      "niche": "holidays",
-      "pop": 67,
-      "mom": 300,
-      "yoy": -20,
-      "rising": false,
-      "score": 167
-    },
-    {
-      "keyword": "last minute christmas gifts",
-      "niche": "home",
-      "pop": 56,
-      "mom": 3000,
-      "yoy": -30,
-      "rising": true,
-      "score": 166
-    },
-    {
-      "keyword": "last minute gift ideas",
-      "niche": "home",
-      "pop": 55,
-      "mom": 700,
-      "yoy": 20,
-      "rising": true,
-      "score": 165
-    },
-    {
-      "keyword": "ugly christmas sweater ideas",
-      "niche": "home",
-      "pop": 64,
-      "mom": 400,
-      "yoy": 400,
-      "rising": false,
-      "score": 164
-    },
-    {
-      "keyword": "christmas charcuterie board ideas",
-      "niche": "holidays",
-      "pop": 64,
-      "mom": 400,
-      "yoy": 3,
-      "rising": false,
-      "score": 164
-    },
-    {
-      "keyword": "christmas punch",
-      "niche": "holidays",
-      "pop": 63,
-      "mom": 500,
-      "yoy": -20,
-      "rising": false,
-      "score": 163
-    },
-    {
-      "keyword": "argos silver palace",
+      "keyword": "jut",
       "niche": "home decor",
-      "pop": 52,
-      "mom": 5000,
+      "pop": 62,
+      "mom": 500,
       "yoy": 10001,
       "rising": true,
-      "score": 162
+      "score": 172
+    },
+    {
+      "keyword": "white elephant gift ideas",
+      "niche": "home",
+      "pop": 71,
+      "mom": 300,
+      "yoy": -10,
+      "rising": false,
+      "score": 171
     },
     {
       "keyword": "merry christmas card",
       "niche": "home",
-      "pop": 52,
-      "mom": 1000,
+      "pop": 58,
+      "mom": 900,
       "yoy": -40,
       "rising": true,
-      "score": 162
+      "score": 168
     },
     {
-      "keyword": "christmas finger foods",
-      "niche": "holidays",
-      "pop": 62,
-      "mom": 700,
-      "yoy": 70,
-      "rising": false,
-      "score": 162
+      "keyword": "christmas card for mom",
+      "niche": "home",
+      "pop": 57,
+      "mom": 2000,
+      "yoy": 40,
+      "rising": true,
+      "score": 167
     },
     {
-      "keyword": "christmas cracker toffee recipe",
+      "keyword": "funny elf on the shelf ideas",
       "niche": "holidays",
-      "pop": 62,
-      "mom": 700,
-      "yoy": 600,
+      "pop": 67,
+      "mom": 1500,
+      "yoy": -30,
       "rising": false,
-      "score": 162
+      "score": 167
+    },
+    {
+      "keyword": "grinch cookies",
+      "niche": "holidays",
+      "pop": 67,
+      "mom": 300,
+      "yoy": -40,
+      "rising": false,
+      "score": 167
+    },
+    {
+      "keyword": "christmas card for dad",
+      "niche": "home",
+      "pop": 55,
+      "mom": 2500,
+      "yoy": 50,
+      "rising": true,
+      "score": 165
     },
     {
       "keyword": "ashley silver palace",
       "niche": "home decor",
-      "pop": 51,
-      "mom": 9500,
+      "pop": 54,
+      "mom": 10001,
       "yoy": 10001,
       "rising": true,
-      "score": 161
+      "score": 164
     },
     {
-      "keyword": "christmas tree with presents",
-      "niche": "home decor",
-      "pop": 49,
-      "mom": 300,
-      "yoy": 0,
+      "keyword": "christmas napkin folding",
+      "niche": "home",
+      "pop": 54,
+      "mom": 400,
+      "yoy": -40,
       "rising": true,
+      "score": 164
+    },
+    {
+      "keyword": "my bedazzled item",
+      "niche": "home",
+      "pop": 53,
+      "mom": 600,
+      "yoy": 10001,
+      "rising": true,
+      "score": 163
+    },
+    {
+      "keyword": "christmas finger foods",
+      "niche": "holidays",
+      "pop": 60,
+      "mom": 600,
+      "yoy": 70,
+      "rising": false,
+      "score": 160
+    },
+    {
+      "keyword": "ugly christmas sweater ideas",
+      "niche": "home",
+      "pop": 59,
+      "mom": 400,
+      "yoy": 400,
+      "rising": false,
+      "score": 159
+    },
+    {
+      "keyword": "christmas charcuterie board ideas",
+      "niche": "holidays",
+      "pop": 59,
+      "mom": 400,
+      "yoy": 3,
+      "rising": false,
       "score": 159
     },
     {
@@ -372,84 +201,102 @@
       "score": 158
     },
     {
-      "keyword": "christmas appetizer ideas",
-      "niche": "holidays",
-      "pop": 58,
-      "mom": 500,
-      "yoy": 4,
-      "rising": false,
-      "score": 158
+      "keyword": "2000s teen room",
+      "niche": "home decor",
+      "pop": 47,
+      "mom": 300,
+      "yoy": 200,
+      "rising": true,
+      "score": 157
     },
     {
-      "keyword": "teacher christmas gift ideas",
-      "niche": "home",
-      "pop": 57,
-      "mom": 300,
-      "yoy": 300,
+      "keyword": "apartment vision board",
+      "niche": "home decor",
+      "pop": 47,
+      "mom": 500,
+      "yoy": 30,
       "rising": false,
       "score": 157
     },
     {
-      "keyword": "decluttering aesthetic",
-      "niche": "home decor",
-      "pop": 44,
-      "mom": 300,
-      "yoy": 90,
-      "rising": false,
-      "score": 154
-    },
-    {
-      "keyword": "christmas card for mom",
+      "keyword": "new years card",
       "niche": "home",
-      "pop": 44,
-      "mom": 2000,
+      "pop": 47,
+      "mom": 600,
       "yoy": 40,
       "rising": true,
-      "score": 154
+      "score": 157
     },
     {
-      "keyword": "new year craft",
-      "niche": "home",
-      "pop": 44,
-      "mom": 800,
-      "yoy": 30,
+      "keyword": "christmas cracker toffee recipe",
+      "niche": "holidays",
+      "pop": 56,
+      "mom": 600,
+      "yoy": 600,
+      "rising": false,
+      "score": 156
+    },
+    {
+      "keyword": "decluttering aesthetic",
+      "niche": "home decor",
+      "pop": 45,
+      "mom": 300,
+      "yoy": 100,
       "rising": true,
-      "score": 154
+      "score": 155
     },
     {
-      "keyword": "new year crafts",
-      "niche": "home",
+      "keyword": "moving in together aesthetic",
+      "niche": "home decor",
+      "pop": 45,
+      "mom": 300,
+      "yoy": 40,
+      "rising": false,
+      "score": 155
+    },
+    {
+      "keyword": "christmas punch",
+      "niche": "holidays",
+      "pop": 55,
+      "mom": 500,
+      "yoy": -20,
+      "rising": false,
+      "score": 155
+    },
+    {
+      "keyword": "clean space",
+      "niche": "home decor",
       "pop": 43,
-      "mom": 900,
-      "yoy": 2,
-      "rising": true,
-      "score": 153
-    },
-    {
-      "keyword": "christmas eve dinner ideas",
-      "niche": "holidays",
-      "pop": 53,
-      "mom": 1000,
-      "yoy": -10,
+      "mom": 600,
+      "yoy": 30,
       "rising": false,
       "score": 153
     },
     {
-      "keyword": "christmas salad",
+      "keyword": "christmas appetizer ideas",
       "niche": "holidays",
       "pop": 53,
-      "mom": 1000,
-      "yoy": -6,
+      "mom": 500,
+      "yoy": 4,
       "rising": false,
       "score": 153
     },
     {
-      "keyword": "christmas card for dad",
-      "niche": "home",
+      "keyword": "elf on the shelf ideas funny hilarious",
+      "niche": "holidays",
+      "pop": 53,
+      "mom": 600,
+      "yoy": -20,
+      "rising": false,
+      "score": 153
+    },
+    {
+      "keyword": "apartment keys",
+      "niche": "home decor",
       "pop": 42,
-      "mom": 3000,
-      "yoy": 50,
-      "rising": true,
+      "mom": 300,
+      "yoy": 20,
+      "rising": false,
       "score": 152
     },
     {
@@ -457,115 +304,142 @@
       "niche": "home",
       "pop": 42,
       "mom": 3500,
-      "yoy": 400,
+      "yoy": 500,
       "rising": false,
       "score": 152
     },
     {
-      "keyword": "elf on the shelf ideas funny hilarious",
-      "niche": "holidays",
-      "pop": 52,
-      "mom": 800,
-      "yoy": -20,
-      "rising": false,
-      "score": 152
-    },
-    {
-      "keyword": "moving in together aesthetic",
+      "keyword": "vision board supplies",
       "niche": "home decor",
       "pop": 41,
-      "mom": 300,
-      "yoy": 50,
+      "mom": 700,
+      "yoy": 2,
       "rising": false,
       "score": 151
     },
     {
-      "keyword": "january decorating ideas",
+      "keyword": "new year crafts",
+      "niche": "home",
+      "pop": 41,
+      "mom": 1000,
+      "yoy": -1,
+      "rising": true,
+      "score": 151
+    },
+    {
+      "keyword": "new year craft",
+      "niche": "home",
+      "pop": 41,
+      "mom": 800,
+      "yoy": 30,
+      "rising": true,
+      "score": 151
+    },
+    {
+      "keyword": "organized",
       "niche": "home decor",
       "pop": 39,
-      "mom": 1500,
-      "yoy": 50,
-      "rising": true,
-      "score": 149
-    },
-    {
-      "keyword": "new years craft",
-      "niche": "home",
-      "pop": 39,
-      "mom": 900,
-      "yoy": 50,
-      "rising": true,
-      "score": 149
-    },
-    {
-      "keyword": "new years crafts",
-      "niche": "home",
-      "pop": 39,
-      "mom": 900,
+      "mom": 300,
       "yoy": 20,
       "rising": true,
       "score": 149
     },
     {
-      "keyword": "new year crafts for toddlers",
-      "niche": "home",
+      "keyword": "buying a house",
+      "niche": "home decor",
       "pop": 39,
-      "mom": 1500,
-      "yoy": -30,
+      "mom": 300,
+      "yoy": 6,
       "rising": false,
       "score": 149
     },
     {
-      "keyword": "new years crafts for kids",
+      "keyword": "new year crafts for kids",
       "niche": "home",
+      "pop": 39,
+      "mom": 1000,
+      "yoy": -30,
+      "rising": true,
+      "score": 149
+    },
+    {
+      "keyword": "saludos navideños",
+      "niche": "holidays",
+      "pop": 39,
+      "mom": 10000,
+      "yoy": 8,
+      "rising": true,
+      "score": 149
+    },
+    {
+      "keyword": "january decorating ideas",
+      "niche": "home decor",
       "pop": 38,
-      "mom": 2000,
-      "yoy": 90,
+      "mom": 1500,
+      "yoy": 50,
       "rising": true,
       "score": 148
     },
     {
-      "keyword": "new years crafts for preschoolers",
-      "niche": "home",
+      "keyword": "organized aesthetic",
+      "niche": "home decor",
       "pop": 38,
-      "mom": 1500,
+      "mom": 400,
       "yoy": 30,
       "rising": true,
       "score": 148
     },
     {
-      "keyword": "christmas side dishes",
-      "niche": "holidays",
-      "pop": 48,
-      "mom": 1000,
+      "keyword": "roburbia house",
+      "niche": "home decor",
+      "pop": 71,
+      "mom": 200,
+      "yoy": 10001,
+      "rising": true,
+      "score": 148
+    },
+    {
+      "keyword": "diy vision board",
+      "niche": "home decor",
+      "pop": 38,
+      "mom": 500,
+      "yoy": 20,
+      "rising": false,
+      "score": 148
+    },
+    {
+      "keyword": "new year activities for kids",
+      "niche": "home",
+      "pop": 38,
+      "mom": 1500,
       "yoy": -30,
       "rising": false,
       "score": 148
     },
     {
-      "keyword": "christmas morning breakfast",
-      "niche": "holidays",
-      "pop": 48,
-      "mom": 1000,
-      "yoy": -30,
+      "keyword": "easter decor ideas",
+      "niche": "home decor",
+      "pop": 37,
+      "mom": 500,
+      "yoy": 1000,
       "rising": false,
-      "score": 148
+      "score": 147
     },
     {
-      "keyword": "primitive valentine decor",
+      "keyword": "new years craft",
       "niche": "home",
       "pop": 37,
-      "mom": 4500,
-      "yoy": 200,
+      "mom": 1000,
+      "yoy": 50,
       "rising": true,
       "score": 147
     },
     {
-      "keyword": "new years activities for kids",
+      "keyword": "new years crafts",
       "niche": "home",
       "pop": 37,
-      "mom": 1500,
-      "yoy": -10,
+      "mom": 1000,
+      "yoy": 20,
       "rising": true,
       "score": 147
     },
@@ -579,56 +453,110 @@
       "score": 147
     },
     {
-      "keyword": "inspirational christmas message",
+      "keyword": "elf farewell ideas",
       "niche": "holidays",
       "pop": 37,
-      "mom": 7500,
-      "yoy": 80,
+      "mom": 9500,
+      "yoy": 200,
       "rising": true,
       "score": 147
     },
     {
-      "keyword": "easter decor ideas",
+      "keyword": "home vision board",
       "niche": "home decor",
       "pop": 36,
-      "mom": 400,
-      "yoy": 1000,
+      "mom": 600,
+      "yoy": 10,
       "rising": false,
       "score": 146
     },
     {
-      "keyword": "moving in together",
-      "niche": "home decor",
-      "pop": 69,
-      "mom": 200,
-      "yoy": 100,
-      "rising": false,
-      "score": 146
-    },
-    {
-      "keyword": "2027 bingo card ideas",
+      "keyword": "primitive valentine decor",
       "niche": "home",
       "pop": 36,
-      "mom": 4000,
-      "yoy": 10001,
+      "mom": 5000,
+      "yoy": 200,
       "rising": true,
       "score": 146
     },
     {
-      "keyword": "saludos navideños",
-      "niche": "holidays",
+      "keyword": "new years crafts for kids",
+      "niche": "home",
       "pop": 36,
-      "mom": 10001,
-      "yoy": 7,
+      "mom": 2500,
+      "yoy": 70,
       "rising": true,
       "score": 146
     },
     {
-      "keyword": "apartment vision board",
+      "keyword": "new years crafts for preschoolers",
+      "niche": "home",
+      "pop": 36,
+      "mom": 2000,
+      "yoy": 30,
+      "rising": true,
+      "score": 146
+    },
+    {
+      "keyword": "valentine’s day decor",
+      "niche": "home",
+      "pop": 36,
+      "mom": 900,
+      "yoy": 2500,
+      "rising": true,
+      "score": 146
+    },
+    {
+      "keyword": "christmas eve dinner ideas",
+      "niche": "holidays",
+      "pop": 46,
+      "mom": 1000,
+      "yoy": -10,
+      "rising": false,
+      "score": 146
+    },
+    {
+      "keyword": "after christmas decor",
       "niche": "home decor",
       "pop": 35,
-      "mom": 400,
-      "yoy": 30,
+      "mom": 1500,
+      "yoy": -30,
+      "rising": false,
+      "score": 145
+    },
+    {
+      "keyword": "new years activities for kids",
+      "niche": "home",
+      "pop": 35,
+      "mom": 2000,
+      "yoy": -20,
+      "rising": true,
+      "score": 145
+    },
+    {
+      "keyword": "new years activities",
+      "niche": "home",
+      "pop": 35,
+      "mom": 1000,
+      "yoy": -10,
+      "rising": true,
+      "score": 145
+    },
+    {
+      "keyword": "january crafts",
+      "niche": "home",
+      "pop": 35,
+      "mom": 500,
+      "yoy": -2,
+      "rising": true,
+      "score": 145
+    },
+    {
+      "keyword": "christmas salad",
+      "niche": "holidays",
+      "pop": 45,
+      "mom": 1000,
+      "yoy": -6,
       "rising": false,
       "score": 145
     },
@@ -636,62 +564,44 @@
       "keyword": "january decorating ideas house",
       "niche": "home decor",
       "pop": 34,
-      "mom": 900,
+      "mom": 1000,
       "yoy": 90,
       "rising": true,
       "score": 144
     },
     {
-      "keyword": "winter decorating ideas",
-      "niche": "home decor",
+      "keyword": "2027 bingo card ideas",
+      "niche": "home",
       "pop": 34,
-      "mom": 500,
-      "yoy": 200,
-      "rising": true,
-      "score": 144
-    },
-    {
-      "keyword": "roburbia house",
-      "niche": "home decor",
-      "pop": 67,
-      "mom": 200,
+      "mom": 4500,
       "yoy": 10001,
       "rising": true,
       "score": 144
     },
     {
-      "keyword": "after christmas decor",
-      "niche": "home decor",
+      "keyword": "last day elf on the shelf ideas",
+      "niche": "holidays",
       "pop": 34,
-      "mom": 1500,
+      "mom": 10001,
+      "yoy": -40,
+      "rising": true,
+      "score": 144
+    },
+    {
+      "keyword": "goodbye elf on the shelf ideas",
+      "niche": "holidays",
+      "pop": 34,
+      "mom": 10000,
+      "yoy": -70,
+      "rising": true,
+      "score": 144
+    },
+    {
+      "keyword": "christmas side dishes",
+      "niche": "holidays",
+      "pop": 44,
+      "mom": 900,
       "yoy": -30,
-      "rising": false,
-      "score": 144
-    },
-    {
-      "keyword": "new years crafts for toddlers",
-      "niche": "home",
-      "pop": 34,
-      "mom": 2000,
-      "yoy": 20,
-      "rising": true,
-      "score": 144
-    },
-    {
-      "keyword": "valentines decor ideas",
-      "niche": "home",
-      "pop": 34,
-      "mom": 1500,
-      "yoy": 700,
-      "rising": true,
-      "score": 144
-    },
-    {
-      "keyword": "diy new years decorations",
-      "niche": "home",
-      "pop": 34,
-      "mom": 1500,
-      "yoy": -20,
       "rising": false,
       "score": 144
     },
@@ -700,54 +610,90 @@
       "niche": "home decor",
       "pop": 33,
       "mom": 2000,
-      "yoy": -20,
-      "rising": false,
-      "score": 143
-    },
-    {
-      "keyword": "clean space",
-      "niche": "home decor",
-      "pop": 33,
-      "mom": 500,
-      "yoy": 30,
-      "rising": false,
-      "score": 143
-    },
-    {
-      "keyword": "apartment keys",
-      "niche": "home decor",
-      "pop": 33,
-      "mom": 300,
-      "yoy": 20,
-      "rising": false,
-      "score": 143
-    },
-    {
-      "keyword": "new year’s eve crafts for kids",
-      "niche": "home",
-      "pop": 33,
-      "mom": 3000,
-      "yoy": 50,
-      "rising": true,
-      "score": 143
-    },
-    {
-      "keyword": "new year crafts for kids",
-      "niche": "home",
-      "pop": 33,
-      "mom": 1000,
       "yoy": -30,
       "rising": true,
       "score": 143
     },
     {
-      "keyword": "christmas cookie",
-      "niche": "holidays",
-      "pop": 76,
-      "mom": 200,
+      "keyword": "january decor",
+      "niche": "home decor",
+      "pop": 33,
+      "mom": 1000,
+      "yoy": 4,
+      "rising": true,
+      "score": 143
+    },
+    {
+      "keyword": "winter decorating ideas after christmas",
+      "niche": "home decor",
+      "pop": 33,
+      "mom": 700,
       "yoy": 20,
+      "rising": true,
+      "score": 143
+    },
+    {
+      "keyword": "winter decorating ideas",
+      "niche": "home decor",
+      "pop": 33,
+      "mom": 500,
+      "yoy": 200,
+      "rising": true,
+      "score": 143
+    },
+    {
+      "keyword": "temperature blanket color palette",
+      "niche": "home decor",
+      "pop": 33,
+      "mom": 300,
+      "yoy": 30,
       "rising": false,
       "score": 143
+    },
+    {
+      "keyword": "moving in together",
+      "niche": "home decor",
+      "pop": 67,
+      "mom": 200,
+      "yoy": 100,
+      "rising": false,
+      "score": 143
+    },
+    {
+      "keyword": "new years crafts for toddlers",
+      "niche": "home",
+      "pop": 33,
+      "mom": 2500,
+      "yoy": 10,
+      "rising": true,
+      "score": 143
+    },
+    {
+      "keyword": "valentines decor ideas",
+      "niche": "home",
+      "pop": 33,
+      "mom": 1500,
+      "yoy": 800,
+      "rising": true,
+      "score": 143
+    },
+    {
+      "keyword": "farewell elf on the shelf ideas",
+      "niche": "holidays",
+      "pop": 33,
+      "mom": 10001,
+      "yoy": 4,
+      "rising": true,
+      "score": 143
+    },
+    {
+      "keyword": "january decor after christmas",
+      "niche": "home decor",
+      "pop": 32,
+      "mom": 3500,
+      "yoy": -8,
+      "rising": true,
+      "score": 142
     },
     {
       "keyword": "after christmas decorating ideas",
@@ -763,143 +709,134 @@
       "niche": "home decor",
       "pop": 32,
       "mom": 2000,
-      "yoy": 40,
+      "yoy": 50,
       "rising": false,
       "score": 142
     },
     {
-      "keyword": "bingo card ideas 2027",
+      "keyword": "2027 punch cards",
       "niche": "home",
       "pop": 32,
-      "mom": 10001,
+      "mom": 3500,
       "yoy": 10001,
       "rising": true,
       "score": 142
+    },
+    {
+      "keyword": "diy new years decorations",
+      "niche": "home",
+      "pop": 32,
+      "mom": 2000,
+      "yoy": -30,
+      "rising": false,
+      "score": 142
+    },
+    {
+      "keyword": "good bye elf on the shelf",
+      "niche": "holidays",
+      "pop": 32,
+      "mom": 10001,
+      "yoy": -40,
+      "rising": true,
+      "score": 142
+    },
+    {
+      "keyword": "blessed christmas greetings",
+      "niche": "holidays",
+      "pop": 32,
+      "mom": 10001,
+      "yoy": -40,
+      "rising": true,
+      "score": 142
+    },
+    {
+      "keyword": "house vision board",
+      "niche": "home decor",
+      "pop": 31,
+      "mom": 500,
+      "yoy": -2,
+      "rising": false,
+      "score": 141
     },
     {
       "keyword": "new years decorations 2027",
       "niche": "home",
-      "pop": 32,
-      "mom": 5500,
+      "pop": 31,
+      "mom": 5000,
       "yoy": 10001,
       "rising": true,
-      "score": 142
+      "score": 141
     },
     {
-      "keyword": "new years activities",
+      "keyword": "new year’s eve crafts for kids",
       "niche": "home",
-      "pop": 32,
-      "mom": 900,
-      "yoy": -5,
-      "rising": true,
-      "score": 142
-    },
-    {
-      "keyword": "january decor after christmas",
-      "niche": "home decor",
       "pop": 31,
-      "mom": 3500,
-      "yoy": -9,
+      "mom": 4000,
+      "yoy": 50,
       "rising": true,
       "score": 141
     },
     {
-      "keyword": "winter decorating ideas after christmas",
-      "niche": "home decor",
+      "keyword": "diy balloon drop",
+      "niche": "home",
       "pop": 31,
-      "mom": 600,
-      "yoy": 20,
+      "mom": 2000,
+      "yoy": -10,
+      "rising": false,
+      "score": 141
+    },
+    {
+      "keyword": "last night elf on the shelf ideas",
+      "niche": "holidays",
+      "pop": 31,
+      "mom": 10001,
+      "yoy": -10,
       "rising": true,
       "score": 141
     },
     {
-      "keyword": "vision board supplies",
-      "niche": "home decor",
+      "keyword": "elf saying goodbye ideas",
+      "niche": "holidays",
       "pop": 31,
-      "mom": 600,
-      "yoy": 4,
+      "mom": 10001,
+      "yoy": -40,
+      "rising": true,
+      "score": 141
+    },
+    {
+      "keyword": "christmas morning breakfast",
+      "niche": "holidays",
+      "pop": 41,
+      "mom": 1000,
+      "yoy": -30,
+      "rising": false,
+      "score": 141
+    },
+    {
+      "keyword": "christmas eve elf on the shelf ideas",
+      "niche": "holidays",
+      "pop": 31,
+      "mom": 6500,
+      "yoy": -10,
       "rising": false,
       "score": 141
     },
     {
       "keyword": "winter mantle ideas",
       "niche": "home decor",
-      "pop": 31,
-      "mom": 400,
-      "yoy": 60,
-      "rising": false,
-      "score": 141
-    },
-    {
-      "keyword": "temperature blanket color palette",
-      "niche": "home decor",
-      "pop": 31,
-      "mom": 300,
-      "yoy": 30,
-      "rising": false,
-      "score": 141
-    },
-    {
-      "keyword": "nye crafts for kids",
-      "niche": "home",
-      "pop": 31,
-      "mom": 3500,
-      "yoy": -4,
-      "rising": false,
-      "score": 141
-    },
-    {
-      "keyword": "last day of elf on the shelf ideas",
-      "niche": "holidays",
-      "pop": 31,
-      "mom": 6000,
-      "yoy": 40,
-      "rising": false,
-      "score": 141
-    },
-    {
-      "keyword": "elf goodbye ideas",
-      "niche": "holidays",
-      "pop": 31,
-      "mom": 6000,
-      "yoy": -20,
-      "rising": false,
-      "score": 141
-    },
-    {
-      "keyword": "merry christmas message",
-      "niche": "holidays",
-      "pop": 31,
-      "mom": 5500,
-      "yoy": -20,
-      "rising": false,
-      "score": 141
-    },
-    {
-      "keyword": "january decor",
-      "niche": "home decor",
       "pop": 30,
-      "mom": 1000,
-      "yoy": 4,
-      "rising": true,
-      "score": 140
-    },
-    {
-      "keyword": "useful 3d prints",
-      "niche": "home decor",
-      "pop": 63,
-      "mom": 200,
-      "yoy": 300,
-      "rising": true,
-      "score": 140
-    },
-    {
-      "keyword": "gift wrapping ideas",
-      "niche": "home",
-      "pop": 73,
-      "mom": 200,
-      "yoy": -2,
+      "mom": 500,
+      "yoy": 70,
       "rising": false,
+      "score": 140
+    },
+    {
+      "keyword": "bingo card ideas 2027",
+      "niche": "home",
+      "pop": 30,
+      "mom": 10001,
+      "yoy": 10001,
+      "rising": true,
       "score": 140
     },
     {
@@ -912,52 +849,7 @@
       "score": 140
     },
     {
-      "keyword": "blessed christmas greetings",
-      "niche": "holidays",
-      "pop": 30,
-      "mom": 10001,
-      "yoy": -40,
-      "rising": true,
-      "score": 140
-    },
-    {
-      "keyword": "goodbye elf on the shelf ideas",
-      "niche": "holidays",
-      "pop": 30,
-      "mom": 10001,
-      "yoy": -70,
-      "rising": true,
-      "score": 140
-    },
-    {
-      "keyword": "elf farewell ideas",
-      "niche": "holidays",
-      "pop": 30,
-      "mom": 10001,
-      "yoy": 200,
-      "rising": true,
-      "score": 140
-    },
-    {
-      "keyword": "new years appetizer ideas",
-      "niche": "holidays",
-      "pop": 30,
-      "mom": 7000,
-      "yoy": 40,
-      "rising": true,
-      "score": 140
-    },
-    {
-      "keyword": "elf goodbye letter",
-      "niche": "holidays",
-      "pop": 30,
-      "mom": 7000,
-      "yoy": -40,
-      "rising": true,
-      "score": 140
-    },
-    {
-      "keyword": "christmas cookie ideas",
+      "keyword": "christmas cookie",
       "niche": "holidays",
       "pop": 74,
       "mom": 200,
@@ -966,118 +858,118 @@
       "score": 140
     },
     {
-      "keyword": "organized aesthetic",
-      "niche": "home decor",
+      "keyword": "nye crafts for kids",
+      "niche": "home",
       "pop": 29,
-      "mom": 400,
-      "yoy": 30,
-      "rising": true,
-      "score": 139
-    },
-    {
-      "keyword": "diy vision board",
-      "niche": "home decor",
-      "pop": 29,
-      "mom": 400,
-      "yoy": 30,
+      "mom": 4500,
+      "yoy": -10,
       "rising": false,
       "score": 139
     },
     {
-      "keyword": "farewell elf on the shelf ideas",
-      "niche": "holidays",
+      "keyword": "new years art projects for kids",
+      "niche": "home",
       "pop": 29,
-      "mom": 10001,
-      "yoy": 4,
-      "rising": true,
-      "score": 139
-    },
-    {
-      "keyword": "good bye elf on the shelf",
-      "niche": "holidays",
-      "pop": 29,
-      "mom": 10001,
+      "mom": 2000,
       "yoy": -40,
+      "rising": false,
+      "score": 139
+    },
+    {
+      "keyword": "merry christmas wishes images",
+      "niche": "holidays",
+      "pop": 29,
+      "mom": 10001,
+      "yoy": 30,
       "rising": true,
       "score": 139
     },
     {
-      "keyword": "new year’s eve appetizer ideas",
+      "keyword": "new years appetizer ideas",
       "niche": "holidays",
       "pop": 29,
-      "mom": 9000,
-      "yoy": 90,
+      "mom": 8500,
+      "yoy": 20,
       "rising": true,
       "score": 139
     },
     {
-      "keyword": "elf last day ideas",
+      "keyword": "new years",
       "niche": "holidays",
-      "pop": 29,
-      "mom": 7000,
-      "yoy": -30,
-      "rising": true,
-      "score": 139
-    },
-    {
-      "keyword": "nye dinner ideas",
-      "niche": "holidays",
-      "pop": 29,
-      "mom": 6500,
+      "pop": 39,
+      "mom": 800,
       "yoy": 20,
       "rising": false,
       "score": 139
     },
     {
-      "keyword": "merry christmas pictures beautiful",
+      "keyword": "nye appetizers easy",
       "niche": "holidays",
       "pop": 29,
-      "mom": 6000,
-      "yoy": 40,
+      "mom": 6500,
+      "yoy": -70,
       "rising": false,
       "score": 139
     },
     {
-      "keyword": "new years eve dessert ideas",
-      "niche": "holidays",
-      "pop": 29,
-      "mom": 5500,
-      "yoy": -20,
-      "rising": false,
-      "score": 139
-    },
-    {
-      "keyword": "new years dessert ideas",
-      "niche": "holidays",
-      "pop": 29,
-      "mom": 5500,
-      "yoy": 30,
-      "rising": false,
-      "score": 139
-    },
-    {
-      "keyword": "nye appetizers",
-      "niche": "holidays",
-      "pop": 29,
-      "mom": 5500,
-      "yoy": -30,
-      "rising": false,
-      "score": 139
-    },
-    {
-      "keyword": "new years eve food ideas",
-      "niche": "holidays",
-      "pop": 29,
-      "mom": 5000,
-      "yoy": 200,
-      "rising": false,
-      "score": 139
+      "keyword": "useful 3d prints",
+      "niche": "home decor",
+      "pop": 62,
+      "mom": 200,
+      "yoy": 300,
+      "rising": true,
+      "score": 138
     },
     {
       "keyword": "sprinkle wallpaper",
       "niche": "home decor",
-      "pop": 62,
+      "pop": 61,
       "mom": 200,
+      "yoy": 2500,
+      "rising": true,
+      "score": 138
+    },
+    {
+      "keyword": "white elephant gifts",
+      "niche": "home",
+      "pop": 72,
+      "mom": 200,
+      "yoy": -20,
+      "rising": false,
+      "score": 138
+    },
+    {
+      "keyword": "vintage valentine crafts ideas",
+      "niche": "home",
+      "pop": 28,
+      "mom": 5500,
+      "yoy": 20,
+      "rising": false,
+      "score": 138
+    },
+    {
+      "keyword": "feliz navidad amiga",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 10001,
+      "yoy": 30,
+      "rising": true,
+      "score": 138
+    },
+    {
+      "keyword": "merry christmas to you and your family",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 10001,
+      "yoy": 40,
+      "rising": true,
+      "score": 138
+    },
+    {
+      "keyword": "feliz navidad imagenes",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 10001,
       "yoy": 2500,
       "rising": true,
       "score": 138
@@ -1092,47 +984,92 @@
       "score": 138
     },
     {
-      "keyword": "last day elf on the shelf ideas",
+      "keyword": "merry christmas friend",
       "niche": "holidays",
       "pop": 28,
       "mom": 10001,
-      "yoy": -40,
+      "yoy": 50,
       "rising": true,
       "score": 138
     },
     {
-      "keyword": "merry christmas wishes images",
+      "keyword": "merry christmas blessings",
       "niche": "holidays",
       "pop": 28,
       "mom": 10001,
-      "yoy": 30,
+      "yoy": 70,
       "rising": true,
       "score": 138
     },
     {
-      "keyword": "new year’s eve dessert ideas",
+      "keyword": "merry christmas friends",
       "niche": "holidays",
       "pop": 28,
-      "mom": 7500,
-      "yoy": 100,
+      "mom": 10001,
+      "yoy": -10,
       "rising": true,
       "score": 138
     },
     {
-      "keyword": "new years",
+      "keyword": "nye snacks",
       "niche": "holidays",
-      "pop": 38,
-      "mom": 700,
+      "pop": 28,
+      "mom": 10001,
+      "yoy": -10,
+      "rising": true,
+      "score": 138
+    },
+    {
+      "keyword": "new year’s eve appetizer ideas",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 10001,
+      "yoy": 80,
+      "rising": true,
+      "score": 138
+    },
+    {
+      "keyword": "feliz navidad frases",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 10001,
+      "yoy": 400,
+      "rising": true,
+      "score": 138
+    },
+    {
+      "keyword": "feliz navidad imagenes bonitas",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 10001,
+      "yoy": -7,
+      "rising": true,
+      "score": 138
+    },
+    {
+      "keyword": "nye dinner ideas",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 8500,
+      "yoy": 4,
+      "rising": true,
+      "score": 138
+    },
+    {
+      "keyword": "merry christmas my love",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 8500,
       "yoy": 20,
-      "rising": false,
+      "rising": true,
       "score": 138
     },
     {
-      "keyword": "nye finger foods",
+      "keyword": "christmas cookie ideas",
       "niche": "holidays",
-      "pop": 28,
-      "mom": 10001,
-      "yoy": 200,
+      "pop": 71,
+      "mom": 200,
+      "yoy": 20,
       "rising": false,
       "score": 138
     },
@@ -1140,62 +1077,134 @@
       "keyword": "nye party food",
       "niche": "holidays",
       "pop": 28,
+      "mom": 8000,
+      "yoy": -20,
+      "rising": false,
+      "score": 138
+    },
+    {
+      "keyword": "new years dessert ideas",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 8000,
+      "yoy": 40,
+      "rising": false,
+      "score": 138
+    },
+    {
+      "keyword": "new year’s eve dessert",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 7500,
+      "yoy": -40,
+      "rising": false,
+      "score": 138
+    },
+    {
+      "keyword": "new years eve dessert ideas",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 7500,
+      "yoy": -20,
+      "rising": false,
+      "score": 138
+    },
+    {
+      "keyword": "nye desserts",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 7000,
+      "yoy": -20,
+      "rising": false,
+      "score": 138
+    },
+    {
+      "keyword": "new year’s eve food",
+      "niche": "holidays",
+      "pop": 28,
+      "mom": 7000,
+      "yoy": -50,
+      "rising": false,
+      "score": 138
+    },
+    {
+      "keyword": "nye dessert",
+      "niche": "holidays",
+      "pop": 28,
       "mom": 6500,
-      "yoy": -6,
+      "yoy": 50,
       "rising": false,
       "score": 138
     },
     {
-      "keyword": "merry christmas images beautiful",
+      "keyword": "new years meal",
       "niche": "holidays",
       "pop": 28,
-      "mom": 6000,
-      "yoy": 60,
+      "mom": 6500,
+      "yoy": 0,
       "rising": false,
       "score": 138
     },
     {
-      "keyword": "funny merry christmas",
-      "niche": "holidays",
-      "pop": 28,
-      "mom": 5000,
-      "yoy": 90,
-      "rising": false,
-      "score": 138
+      "keyword": "new home aesthetic",
+      "niche": "home decor",
+      "pop": 27,
+      "mom": 400,
+      "yoy": -20,
+      "rising": true,
+      "score": 137
+    },
+    {
+      "keyword": "temperature blanket crochet",
+      "niche": "home decor",
+      "pop": 27,
+      "mom": 300,
+      "yoy": -20,
+      "rising": true,
+      "score": 137
+    },
+    {
+      "keyword": "organization aesthetic",
+      "niche": "home decor",
+      "pop": 27,
+      "mom": 300,
+      "yoy": -10,
+      "rising": true,
+      "score": 137
+    },
+    {
+      "keyword": "2026 christmas haul",
+      "niche": "home",
+      "pop": 27,
+      "mom": 10001,
+      "yoy": 10001,
+      "rising": true,
+      "score": 137
     },
     {
       "keyword": "christmas haul 2026",
       "niche": "home",
       "pop": 27,
       "mom": 6000,
-      "yoy": 7000,
+      "yoy": 6500,
       "rising": true,
       "score": 137
     },
     {
-      "keyword": "stocking stuffers for men",
-      "niche": "home",
-      "pop": 70,
-      "mom": 200,
-      "yoy": -50,
-      "rising": false,
-      "score": 137
-    },
-    {
-      "keyword": "feliz navidad amiga",
+      "keyword": "christmas eve blessings",
       "niche": "holidays",
       "pop": 27,
       "mom": 10001,
-      "yoy": 30,
+      "yoy": 50,
       "rising": true,
       "score": 137
     },
     {
-      "keyword": "merry christmas to you and your family",
+      "keyword": "good morning christmas eve",
       "niche": "holidays",
       "pop": 27,
       "mom": 10001,
-      "yoy": 40,
+      "yoy": 50,
       "rising": true,
       "score": 137
     },
@@ -1209,47 +1218,56 @@
       "score": 137
     },
     {
-      "keyword": "last night elf on the shelf ideas",
+      "keyword": "happy christmas eve",
       "niche": "holidays",
       "pop": 27,
       "mom": 10001,
-      "yoy": -10,
+      "yoy": 40,
       "rising": true,
       "score": 137
     },
     {
-      "keyword": "feliz navidad imagenes",
+      "keyword": "happy christmas eve images",
       "niche": "holidays",
       "pop": 27,
       "mom": 10001,
-      "yoy": 2500,
+      "yoy": -20,
       "rising": true,
       "score": 137
     },
     {
-      "keyword": "merry christmas friend",
+      "keyword": "feliz navidad mensajes",
       "niche": "holidays",
       "pop": 27,
       "mom": 10001,
-      "yoy": 50,
+      "yoy": -20,
       "rising": true,
       "score": 137
     },
     {
-      "keyword": "merry christmas blessings",
+      "keyword": "christmas eve quotes",
       "niche": "holidays",
       "pop": 27,
       "mom": 10001,
-      "yoy": 70,
+      "yoy": -30,
       "rising": true,
       "score": 137
     },
     {
-      "keyword": "elf saying goodbye ideas",
+      "keyword": "nye finger foods",
       "niche": "holidays",
       "pop": 27,
       "mom": 10001,
-      "yoy": -40,
+      "yoy": 200,
+      "rising": true,
+      "score": 137
+    },
+    {
+      "keyword": "merry christmas sister",
+      "niche": "holidays",
+      "pop": 27,
+      "mom": 10001,
+      "yoy": 40,
       "rising": true,
       "score": 137
     },
@@ -1263,20 +1281,20 @@
       "score": 137
     },
     {
+      "keyword": "nye appetizer ideas",
+      "niche": "holidays",
+      "pop": 27,
+      "mom": 10001,
+      "yoy": 1500,
+      "rising": true,
+      "score": 137
+    },
+    {
       "keyword": "good morning merry christmas",
       "niche": "holidays",
       "pop": 27,
       "mom": 10001,
       "yoy": 0,
-      "rising": true,
-      "score": 137
-    },
-    {
-      "keyword": "merry christmas friends",
-      "niche": "holidays",
-      "pop": 27,
-      "mom": 10001,
-      "yoy": -10,
       "rising": true,
       "score": 137
     },
@@ -1299,29 +1317,20 @@
       "score": 137
     },
     {
-      "keyword": "christmas eve eve",
+      "keyword": "new year’s eve dessert ideas",
       "niche": "holidays",
       "pop": 27,
       "mom": 10001,
-      "yoy": 30,
+      "yoy": 90,
       "rising": true,
       "score": 137
     },
     {
-      "keyword": "feliz navidad imagenes bonitas",
+      "keyword": "nye appetizers",
       "niche": "holidays",
       "pop": 27,
-      "mom": 10001,
-      "yoy": -7,
-      "rising": true,
-      "score": 137
-    },
-    {
-      "keyword": "feliz navidad frases",
-      "niche": "holidays",
-      "pop": 27,
-      "mom": 10001,
-      "yoy": 400,
+      "mom": 8500,
+      "yoy": -20,
       "rising": true,
       "score": 137
     },
@@ -1329,22 +1338,13 @@
       "keyword": "merry christmas jesus",
       "niche": "holidays",
       "pop": 27,
-      "mom": 9500,
+      "mom": 8500,
       "yoy": -1,
       "rising": true,
       "score": 137
     },
     {
-      "keyword": "merry christmas my love",
-      "niche": "holidays",
-      "pop": 27,
-      "mom": 9000,
-      "yoy": 20,
-      "rising": true,
-      "score": 137
-    },
-    {
-      "keyword": "christmas eve elf on the shelf ideas",
+      "keyword": "new year’s eve snacks",
       "niche": "holidays",
       "pop": 27,
       "mom": 8500,
